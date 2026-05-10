@@ -1,0 +1,869 @@
+match_id,season,match_date,home_team,away_team,home_score,away_score,competition,stadium,referee
+3773386,2020/2021,2020-10-31,Deportivo Alavés,Barcelona,1,1,La Liga,Estadio de Mendizorroza,
+3773565,2020/2021,2021-01-09,Granada,Barcelona,0,4,La Liga,Estadio Nuevo Los Cármenes,Ricardo De Burgos Bengoetxea
+3773457,2020/2021,2021-05-16,Barcelona,Celta Vigo,1,2,La Liga,Spotify Camp Nou,
+3773631,2020/2021,2021-02-07,Real Betis,Barcelona,2,3,La Liga,Estadio Benito Villamarín,
+3773665,2020/2021,2021-03-06,Osasuna,Barcelona,0,2,La Liga,Estadio El Sadar,Guillermo Cuadra Fernández
+3773497,2020/2021,2021-04-10,Real Madrid,Barcelona,2,1,La Liga,Estadio Alfredo Di Stéfano,Jesús Gil Manzano
+3773660,2020/2021,2020-12-13,Barcelona,Levante UD,1,0,La Liga,Spotify Camp Nou,Ricardo De Burgos Bengoetxea
+3773593,2020/2021,2020-09-27,Barcelona,Villarreal,4,0,La Liga,Spotify Camp Nou,Guillermo Cuadra Fernández
+3773466,2020/2021,2020-10-01,Celta Vigo,Barcelona,0,3,La Liga,Abanca-Balaídos,Carlos del Cerro Grande
+3773585,2020/2021,2020-10-24,Barcelona,Real Madrid,1,3,La Liga,Spotify Camp Nou,Juan Martínez Munuera
+3773552,2020/2021,2021-01-03,Huesca,Barcelona,0,1,La Liga,Estadio El Alcoraz,Guillermo Cuadra Fernández
+3773672,2020/2021,2020-10-04,Barcelona,Sevilla,1,1,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+3773587,2020/2021,2020-10-17,Getafe,Barcelona,1,0,La Liga,Coliseum Alfonso Pérez,César Soto Grado
+3773656,2020/2021,2020-11-21,Atlético Madrid,Barcelona,1,0,La Liga,	Estádio Cívitas Metropolitano,
+3773377,2020/2021,2020-12-19,Barcelona,Valencia,2,2,La Liga,Spotify Camp Nou,Alejandro José Hernández Hernández
+3773586,2020/2021,2021-04-29,Barcelona,Granada,1,2,La Liga,Spotify Camp Nou,Pablo González Fuertes
+3773372,2020/2021,2021-05-08,Barcelona,Atlético Madrid,0,0,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+3773387,2020/2021,2021-05-11,Levante UD,Barcelona,3,3,La Liga,Estadio Ciudad de Valencia,José Luis Munuera Montero
+3773695,2020/2021,2021-05-02,Valencia,Barcelona,2,3,La Liga,Estadio de Mestalla,José María Sánchez Martínez
+3773369,2020/2021,2021-03-15,Barcelona,Huesca,4,1,La Liga,Spotify Camp Nou,Adrián Cordero Vega
+3773661,2020/2021,2021-04-22,Barcelona,Getafe,5,2,La Liga,Spotify Camp Nou,Jorge Figueroa Vázquez
+3773597,2020/2021,2021-03-21,Real Sociedad,Barcelona,1,6,La Liga,Reale Arena,José Luis Munuera Montero
+3773523,2020/2021,2020-12-16,Barcelona,Real Sociedad,2,1,La Liga,Spotify Camp Nou,José María Sánchez Martínez
+3773571,2020/2021,2020-12-22,Real Valladolid,Barcelona,0,3,La Liga,Estadio Municipal José Zorrilla,Mario Melero López
+3773428,2020/2021,2020-12-05,Cádiz,Barcelona,2,1,La Liga,Estadio Nuevo Mirandilla,César Soto Grado
+3764661,2020/2021,2021-01-06,Athletic Club,Barcelona,2,3,La Liga,San Mamés Barria,Carlos del Cerro Grande
+3773526,2020/2021,2021-02-13,Barcelona,Deportivo Alavés,5,1,La Liga,Spotify Camp Nou,Jorge Figueroa Vázquez
+3773474,2020/2021,2021-04-05,Barcelona,Real Valladolid,1,0,La Liga,Spotify Camp Nou,Santiago Jaime Latre
+3773625,2020/2021,2021-02-27,Sevilla,Barcelona,0,2,La Liga,Estadio Ramón Sánchez Pizjuán,Alejandro José Hernández Hernández
+3773403,2020/2021,2021-01-31,Barcelona,Athletic Club,2,1,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+3773547,2020/2021,2020-11-29,Barcelona,Osasuna,4,0,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+3773415,2020/2021,2021-02-21,Barcelona,Cádiz,1,1,La Liga,Spotify Camp Nou,Juan Martínez Munuera
+3764440,2020/2021,2021-02-24,Barcelona,Elche,3,0,La Liga,Spotify Camp Nou,Isidro Díaz de Mera Escuderos
+3773689,2020/2021,2021-04-25,Villarreal,Barcelona,1,2,La Liga,Estadio de la Cerámica,Carlos del Cerro Grande
+3773477,2020/2021,2020-11-07,Barcelona,Real Betis,5,2,La Liga,Spotify Camp Nou,
+303731,2019/2020,2020-02-22,Barcelona,Eibar,5,0,La Liga,Spotify Camp Nou,
+303532,2019/2020,2020-06-16,Barcelona,Leganés,2,0,La Liga,Spotify Camp Nou,
+303516,2019/2020,2020-06-27,Celta Vigo,Barcelona,2,2,La Liga,Abanca-Balaídos,
+303596,2019/2020,2019-12-18,Barcelona,Real Madrid,0,0,La Liga,Spotify Camp Nou,
+303430,2019/2020,2019-09-24,Barcelona,Villarreal,2,1,La Liga,Spotify Camp Nou,
+303725,2019/2020,2020-07-05,Villarreal,Barcelona,1,4,La Liga,Estadio de la Cerámica,
+303504,2019/2020,2019-11-02,Levante UD,Barcelona,3,1,La Liga,Estadio Ciudad de Valencia,
+303451,2019/2020,2019-12-07,Barcelona,Mallorca,5,2,La Liga,Spotify Camp Nou,
+303664,2019/2020,2019-12-14,Real Sociedad,Barcelona,2,2,La Liga,Reale Arena,
+303682,2019/2020,2020-02-02,Barcelona,Levante UD,2,1,La Liga,Spotify Camp Nou,
+303400,2019/2020,2020-01-25,Valencia,Barcelona,2,0,La Liga,Estadio de Mestalla,Jesús Gil Manzano
+303634,2019/2020,2020-07-16,Barcelona,Osasuna,1,2,La Liga,Spotify Camp Nou,
+303421,2019/2020,2020-07-19,Deportivo Alavés,Barcelona,0,5,La Liga,Estadio de Mendizorroza,
+303493,2019/2020,2020-06-23,Barcelona,Athletic Club,1,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+303680,2019/2020,2020-07-11,Real Valladolid,Barcelona,0,1,La Liga,Estadio Municipal José Zorrilla,Antonio Miguel Mateu Lahoz
+303479,2019/2020,2020-03-07,Barcelona,Real Sociedad,1,0,La Liga,Spotify Camp Nou,
+303615,2019/2020,2020-07-08,Barcelona,Espanyol,1,0,La Liga,Spotify Camp Nou,
+303696,2019/2020,2020-06-30,Barcelona,Atlético Madrid,2,2,La Liga,Spotify Camp Nou,
+303487,2019/2020,2019-11-09,Barcelona,Celta Vigo,4,1,La Liga,Spotify Camp Nou,
+303600,2019/2020,2019-10-29,Barcelona,Real Valladolid,5,1,La Liga,Spotify Camp Nou,
+303548,2019/2020,2020-06-13,Mallorca,Barcelona,0,4,La Liga,Estadi Mallorca Son Moix,
+303652,2019/2020,2020-01-04,Espanyol,Barcelona,2,2,La Liga,RCDE Stadium,
+303674,2019/2020,2020-06-19,Sevilla,Barcelona,0,0,La Liga,Estadio Ramón Sánchez Pizjuán,José Luis González González
+303470,2019/2020,2020-03-01,Real Madrid,Barcelona,2,0,La Liga,Estadio Santiago Bernabéu,Antonio Miguel Mateu Lahoz
+303700,2019/2020,2019-10-19,Eibar,Barcelona,0,3,La Liga,Estadio Municipal de Ipurúa,
+303707,2019/2020,2020-02-09,Real Betis,Barcelona,2,3,La Liga,Estadio Benito Villamarín,
+303666,2019/2020,2019-09-21,Granada,Barcelona,2,0,La Liga,Estadio Nuevo Los Cármenes,
+303715,2019/2020,2019-11-23,Leganés,Barcelona,1,2,La Liga,Estadio Municipal de Butarque,
+303377,2019/2020,2020-02-15,Barcelona,Getafe,2,1,La Liga,Spotify Camp Nou,
+303524,2019/2020,2019-12-01,Atlético Madrid,Barcelona,0,1,La Liga,	Estádio Cívitas Metropolitano,Antonio Miguel Mateu Lahoz
+303517,2019/2020,2019-12-21,Barcelona,Deportivo Alavés,4,1,La Liga,Spotify Camp Nou,
+303610,2019/2020,2020-01-19,Barcelona,Granada,1,0,La Liga,Spotify Camp Nou,
+303473,2019/2020,2019-10-06,Barcelona,Sevilla,4,0,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+15978,2018/2019,2018-09-15,Real Sociedad,Barcelona,1,2,La Liga,Reale Arena,Carlos del Cerro Grande
+15998,2018/2019,2018-09-26,Leganés,Barcelona,2,1,La Liga,Estadio Municipal de Butarque,Alberto Undiano Mallenco
+16029,2018/2019,2018-10-20,Barcelona,Sevilla,4,2,La Liga,Spotify Camp Nou,
+16073,2018/2019,2018-11-24,Atlético Madrid,Barcelona,1,1,La Liga,	Estádio Cívitas Metropolitano,Jesús Gil Manzano
+16086,2018/2019,2018-12-08,Espanyol,Barcelona,0,4,La Liga,RCDE Stadium,
+16190,2018/2019,2019-02-23,Sevilla,Barcelona,2,4,La Liga,Estadio Ramón Sánchez Pizjuán,Antonio Miguel Mateu Lahoz
+16109,2018/2019,2018-12-22,Barcelona,Celta Vigo,2,0,La Liga,Spotify Camp Nou,Eduardo Prieto Iglesias
+16120,2018/2019,2019-01-06,Getafe,Barcelona,1,2,La Liga,Coliseum Alfonso Pérez,
+16182,2018/2019,2019-02-16,Barcelona,Real Valladolid,1,0,La Liga,Spotify Camp Nou,
+16215,2018/2019,2019-03-17,Real Betis,Barcelona,1,4,La Liga,Estadio Benito Villamarín,
+16173,2018/2019,2019-02-10,Athletic Club,Barcelona,0,0,La Liga,San Mamés Barria,Carlos del Cerro Grande
+16265,2018/2019,2019-04-20,Barcelona,Real Sociedad,2,1,La Liga,Spotify Camp Nou,
+15946,2018/2019,2018-08-18,Barcelona,Deportivo Alavés,3,0,La Liga,Spotify Camp Nou,José María Sánchez Martínez
+16157,2018/2019,2019-02-02,Barcelona,Valencia,2,2,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+16136,2018/2019,2019-01-20,Barcelona,Leganés,3,1,La Liga,Spotify Camp Nou,Ricardo De Burgos Bengoetxea
+16248,2018/2019,2019-04-06,Barcelona,Atlético Madrid,2,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+16056,2018/2019,2018-11-11,Barcelona,Real Betis,3,4,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+16289,2018/2019,2019-04-27,Barcelona,Levante UD,1,0,La Liga,Spotify Camp Nou,Ricardo De Burgos Bengoetxea
+16079,2018/2019,2018-12-02,Barcelona,Villarreal,2,0,La Liga,Spotify Camp Nou,José Luis Munuera Montero
+16149,2018/2019,2019-01-27,Girona,Barcelona,0,2,La Liga,Estadi Municipal de Montilivi,Pablo González Fuertes
+16275,2018/2019,2019-04-23,Deportivo Alavés,Barcelona,0,2,La Liga,Estadio de Mendizorroza,
+15973,2018/2019,2018-09-02,Barcelona,Huesca,8,2,La Liga,Spotify Camp Nou,Mario Melero López
+16317,2018/2019,2019-05-19,Eibar,Barcelona,2,2,La Liga,Estadio Municipal de Ipurúa,
+16131,2018/2019,2019-01-13,Barcelona,Eibar,3,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+16205,2018/2019,2019-03-09,Barcelona,Rayo Vallecano,3,1,La Liga,Spotify Camp Nou,
+16095,2018/2019,2018-12-16,Levante UD,Barcelona,0,5,La Liga,Estadio Ciudad de Valencia,José Luis González González
+16306,2018/2019,2019-05-12,Barcelona,Getafe,2,0,La Liga,Spotify Camp Nou,José Luis González González
+16010,2018/2019,2018-09-29,Barcelona,Athletic Club,1,1,La Liga,Spotify Camp Nou,
+15986,2018/2019,2018-09-23,Barcelona,Girona,2,2,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+16240,2018/2019,2019-04-02,Villarreal,Barcelona,4,4,La Liga,Estadio de la Cerámica,
+16023,2018/2019,2018-10-07,Valencia,Barcelona,1,1,La Liga,Estadio de Mestalla,José Luis González González
+16196,2018/2019,2019-03-02,Real Madrid,Barcelona,0,1,La Liga,Estadio Santiago Bernabéu,Alberto Undiano Mallenco
+15956,2018/2019,2018-08-25,Real Valladolid,Barcelona,0,1,La Liga,Estadio Municipal José Zorrilla,Ricardo De Burgos Bengoetxea
+16231,2018/2019,2019-03-30,Barcelona,Espanyol,2,0,La Liga,Spotify Camp Nou,
+9880,2017/2018,2018-04-14,Barcelona,Valencia,2,1,La Liga,Spotify Camp Nou,Carlos del Cerro Grande
+9912,2017/2018,2018-04-29,RC Deportivo La Coruña,Barcelona,2,4,La Liga,Estadio Abanca-Riazor,Ricardo De Burgos Bengoetxea
+9924,2017/2018,2018-05-06,Barcelona,Real Madrid,2,2,La Liga,Spotify Camp Nou,Alejandro José Hernández Hernández
+9855,2017/2018,2018-03-18,Barcelona,Athletic Club,2,0,La Liga,Spotify Camp Nou,Santiago Jaime Latre
+9827,2017/2018,2018-03-01,Las Palmas,Barcelona,1,1,La Liga,Estadio de Gran Canaria,Antonio Miguel Mateu Lahoz
+9799,2017/2018,2018-02-17,Eibar,Barcelona,0,2,La Liga,Estadio Municipal de Ipurúa,Alejandro José Hernández Hernández
+9636,2017/2018,2017-10-01,Barcelona,Las Palmas,3,0,La Liga,Spotify Camp Nou,José Luis Munuera Montero
+9609,2017/2018,2017-09-19,Barcelona,Eibar,6,1,La Liga,Spotify Camp Nou,Alejandro José Hernández Hernández
+9575,2017/2018,2017-08-20,Barcelona,Real Betis,2,0,La Liga,Spotify Camp Nou,Daniel Jesús Trujillo Suárez
+9928,2017/2018,2018-05-09,Barcelona,Villarreal,5,1,La Liga,Spotify Camp Nou,
+9736,2017/2018,2017-12-23,Real Madrid,Barcelona,0,3,La Liga,Estadio Santiago Bernabéu,
+9742,2017/2018,2018-01-07,Barcelona,Levante UD,3,0,La Liga,Spotify Camp Nou,
+9765,2017/2018,2018-01-21,Real Betis,Barcelona,0,5,La Liga,Estadio Benito Villamarín,
+9661,2017/2018,2017-10-28,Athletic Club,Barcelona,0,2,La Liga,San Mamés Barria,Juan Martínez Munuera
+9592,2017/2018,2017-09-09,Barcelona,Espanyol,5,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+9870,2017/2018,2018-04-07,Barcelona,Leganés,3,1,La Liga,Spotify Camp Nou,Ricardo De Burgos Bengoetxea
+9783,2017/2018,2018-02-04,Espanyol,Barcelona,1,1,La Liga,RCDE Stadium,Jesús Gil Manzano
+9700,2017/2018,2017-12-02,Barcelona,Celta Vigo,2,2,La Liga,Spotify Camp Nou,
+9860,2017/2018,2018-03-31,Sevilla,Barcelona,2,2,La Liga,Estadio Ramón Sánchez Pizjuán,José Luis González González
+9695,2017/2018,2017-11-26,Valencia,Barcelona,1,1,La Liga,Estadio de Mestalla,Ignacio Iglesias Villanueva
+9794,2017/2018,2018-02-11,Barcelona,Getafe,0,0,La Liga,Spotify Camp Nou,David Fernández Borbalan
+9717,2017/2018,2017-12-10,Villarreal,Barcelona,0,2,La Liga,Estadio de la Cerámica,
+9673,2017/2018,2017-11-04,Barcelona,Sevilla,2,1,La Liga,Spotify Camp Nou,José Luis González González
+9650,2017/2018,2017-10-21,Barcelona,Málaga,2,0,La Liga,Spotify Camp Nou,
+9620,2017/2018,2017-09-23,Girona,Barcelona,0,3,La Liga,Estadi Municipal de Montilivi,José María Sánchez Martínez
+9837,2017/2018,2018-03-04,Barcelona,Atlético Madrid,1,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+9811,2017/2018,2018-02-24,Barcelona,Girona,6,1,La Liga,Spotify Camp Nou,
+9642,2017/2018,2017-10-14,Atlético Madrid,Barcelona,1,1,La Liga,	Estádio Cívitas Metropolitano,Antonio Miguel Mateu Lahoz
+9774,2017/2018,2018-01-28,Barcelona,Deportivo Alavés,2,1,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+9602,2017/2018,2017-09-16,Getafe,Barcelona,1,2,La Liga,Coliseum Alfonso Pérez,David Fernández Borbalan
+9948,2017/2018,2018-05-20,Barcelona,Real Sociedad,1,0,La Liga,Spotify Camp Nou,José Luis Munuera Montero
+9682,2017/2018,2017-11-18,Leganés,Barcelona,0,3,La Liga,Estadio Municipal de Butarque,Alberto Undiano Mallenco
+9581,2017/2018,2017-08-26,Deportivo Alavés,Barcelona,0,2,La Liga,Estadio de Mendizorroza,Carlos del Cerro Grande
+9726,2017/2018,2017-12-17,Barcelona,RC Deportivo La Coruña,4,0,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+9754,2017/2018,2018-01-14,Real Sociedad,Barcelona,2,4,La Liga,Reale Arena,José Luis González González
+9889,2017/2018,2018-04-17,Celta Vigo,Barcelona,2,2,La Liga,Abanca-Balaídos,David Fernández Borbalan
+266989,2016/2017,2016-11-06,Sevilla,Barcelona,1,2,La Liga,Estadio Ramón Sánchez Pizjuán,
+266357,2016/2017,2016-12-10,Osasuna,Barcelona,0,3,La Liga,Estadio El Sadar,
+267569,2016/2017,2017-04-23,Real Madrid,Barcelona,2,3,La Liga,Estadio Santiago Bernabéu,
+267212,2016/2017,2016-09-17,Leganés,Barcelona,1,5,La Liga,Estadio Municipal de Butarque,
+266669,2016/2017,2016-09-10,Barcelona,Deportivo Alavés,1,2,La Liga,Spotify Camp Nou,
+266892,2016/2017,2016-08-28,Athletic Club,Barcelona,0,1,La Liga,San Mamés Barria,Antonio Miguel Mateu Lahoz
+267220,2016/2017,2016-09-21,Barcelona,Atlético Madrid,1,1,La Liga,Spotify Camp Nou,David Fernández Borbalan
+267670,2016/2017,2016-08-20,Barcelona,Real Betis,6,2,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+266516,2016/2017,2017-01-29,Real Betis,Barcelona,1,1,La Liga,Estadio Benito Villamarín,
+267039,2016/2017,2017-05-14,Las Palmas,Barcelona,1,4,La Liga,Estadio de Gran Canaria,José Luis González González
+266477,2016/2017,2017-01-08,Villarreal,Barcelona,1,1,La Liga,Estadio de la Cerámica,Ignacio Iglesias Villanueva
+267101,2016/2017,2017-04-26,Barcelona,Osasuna,7,1,La Liga,Spotify Camp Nou,
+266440,2016/2017,2017-03-19,Barcelona,Valencia,4,2,La Liga,Spotify Camp Nou,
+266033,2016/2017,2016-10-22,Valencia,Barcelona,2,3,La Liga,Estadio de Mestalla,Alberto Undiano Mallenco
+267660,2016/2017,2017-03-12,RC Deportivo La Coruña,Barcelona,2,1,La Liga,Estadio Abanca-Riazor,David Fernández Borbalan
+266273,2016/2017,2017-02-11,Deportivo Alavés,Barcelona,0,6,La Liga,Estadio de Mendizorroza,Carlos Clos Gómez
+267395,2016/2017,2017-01-14,Barcelona,Las Palmas,5,0,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+266874,2016/2017,2017-02-04,Barcelona,Athletic Club,3,0,La Liga,Spotify Camp Nou,José Luis González González
+266731,2016/2017,2017-01-22,Eibar,Barcelona,0,4,La Liga,Estadio Municipal de Ipurúa,
+266528,2016/2017,2016-12-18,Barcelona,Espanyol,4,1,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+266280,2016/2017,2017-04-05,Barcelona,Sevilla,3,0,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+267432,2016/2017,2017-05-21,Barcelona,Eibar,4,2,La Liga,Spotify Camp Nou,
+267076,2016/2017,2016-12-03,Barcelona,Real Madrid,1,1,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+267590,2016/2017,2017-04-08,Málaga,Barcelona,2,0,La Liga,Estadio La Rosaleda,Jesús Gil Manzano
+267373,2016/2017,2017-04-15,Barcelona,Real Sociedad,3,2,La Liga,Spotify Camp Nou,
+267077,2016/2017,2017-04-29,Espanyol,Barcelona,0,3,La Liga,RCDE Stadium,Alberto Undiano Mallenco
+266952,2016/2017,2017-05-06,Barcelona,Villarreal,4,1,La Liga,Spotify Camp Nou,
+267464,2016/2017,2017-02-26,Atlético Madrid,Barcelona,1,2,La Liga,Estadio Vicente Calderón,Antonio Miguel Mateu Lahoz
+266299,2016/2017,2017-03-04,Barcelona,Celta Vigo,5,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+266191,2016/2017,2016-11-27,Real Sociedad,Barcelona,1,1,La Liga,Reale Arena,Jesús Gil Manzano
+265952,2016/2017,2017-03-01,Barcelona,Sporting Gijón,6,1,La Liga,Spotify Camp Nou,
+267492,2016/2017,2016-10-15,Barcelona,RC Deportivo La Coruña,4,0,La Liga,Spotify Camp Nou,
+267596,2016/2017,2017-02-19,Barcelona,Leganés,2,1,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+267058,2016/2017,2016-10-29,Barcelona,Granada,1,0,La Liga,Spotify Camp Nou,
+3825848,2015/2016,2015-09-23,Levante UD,Eibar,2,2,La Liga,Estadio Ciudad de Valencia,
+3825895,2015/2016,2015-09-23,Las Palmas,Sevilla,2,0,La Liga,Estadio de Gran Canaria,Carlos del Cerro Grande
+3825894,2015/2016,2016-05-01,RC Deportivo La Coruña,Getafe,0,2,La Liga,Estadio Abanca-Riazor,Carlos Clos Gómez
+3825855,2015/2016,2016-05-02,Málaga,Levante UD,3,1,La Liga,Estadio La Rosaleda,Iñaki Bikandi Garrido
+3825908,2015/2016,2016-05-15,Espanyol,Eibar,4,2,La Liga,RCDE Stadium,Mario Melero López
+3825883,2015/2016,2016-05-15,Málaga,Las Palmas,4,1,La Liga,Estadio La Rosaleda,Ricardo De Burgos Bengoetxea
+3825900,2015/2016,2016-05-15,Sporting Gijón,Villarreal,2,0,La Liga,Estadio Municipal El Molinón,Alberto Undiano Mallenco
+3825902,2015/2016,2016-05-15,Rayo Vallecano,Levante UD,3,1,La Liga,Estadio de Vallecas,Carlos Clos Gómez
+3825876,2015/2016,2016-05-15,Real Betis,Getafe,2,1,La Liga,Estadio Benito Villamarín,Jesús Gil Manzano
+3825846,2015/2016,2016-05-14,RC Deportivo La Coruña,Real Madrid,0,2,La Liga,Estadio Abanca-Riazor,Antonio Miguel Mateu Lahoz
+3825869,2015/2016,2016-05-14,Athletic Club,Sevilla,3,1,La Liga,San Mamés Barria,Alfonso Álvarez Izquierdo
+3825882,2015/2016,2016-05-14,Atlético Madrid,Celta Vigo,2,0,La Liga,Estadio Vicente Calderón,David Fernández Borbalan
+3825849,2015/2016,2016-05-13,Valencia,Real Sociedad,0,1,La Liga,Estadio de Mestalla,Carlos Velasco Carballo
+3825860,2015/2016,2016-05-08,Levante UD,Atlético Madrid,2,1,La Liga,Estadio Ciudad de Valencia,José Luis González González
+3825847,2015/2016,2016-04-23,Eibar,RC Deportivo La Coruña,1,1,La Liga,Estadio Municipal de Ipurúa,Eduardo Prieto Iglesias
+3825817,2015/2016,2016-03-18,Getafe,Eibar,1,1,La Liga,Coliseum Alfonso Pérez,Ignacio Iglesias Villanueva
+3825778,2015/2016,2016-02-20,Real Betis,Sporting Gijón,1,1,La Liga,Estadio Benito Villamarín,Alfonso Álvarez Izquierdo
+3825777,2015/2016,2016-02-19,Levante UD,Getafe,3,0,La Liga,Estadio Ciudad de Valencia,José Luis González González
+3825740,2015/2016,2016-01-18,Eibar,Granada,5,1,La Liga,Estadio Municipal de Ipurúa,José María Sánchez Martínez
+3825875,2015/2016,2016-04-24,Villarreal,Real Sociedad,0,0,La Liga,Estadio de la Cerámica,David Fernández Borbalan
+3825884,2015/2016,2016-04-24,Sevilla,Real Betis,2,0,La Liga,Estadio Ramón Sánchez Pizjuán,Carlos Velasco Carballo
+3825842,2015/2016,2016-04-24,Levante UD,Athletic Club,2,2,La Liga,Estadio Ciudad de Valencia,Ignacio Iglesias Villanueva
+3825890,2015/2016,2016-04-23,Atlético Madrid,Málaga,1,0,La Liga,Estadio Vicente Calderón,Antonio Miguel Mateu Lahoz
+3825871,2015/2016,2016-04-22,Las Palmas,Espanyol,4,0,La Liga,Estadio de Gran Canaria,Mario Melero López
+3825896,2015/2016,2016-04-21,Granada,Levante UD,5,1,La Liga,Estadio Nuevo Los Cármenes,Santiago Jaime Latre
+3825841,2015/2016,2016-04-21,Real Sociedad,Getafe,1,2,La Liga,Reale Arena,José María Sánchez Martínez
+3825843,2015/2016,2016-04-20,Málaga,Rayo Vallecano,1,1,La Liga,Estadio La Rosaleda,Alberto Undiano Mallenco
+3825839,2015/2016,2016-04-20,Sporting Gijón,Sevilla,2,1,La Liga,Estadio Municipal El Molinón,José Luis González González
+3825838,2015/2016,2016-04-20,Athletic Club,Atlético Madrid,0,1,La Liga,San Mamés Barria,Juan Martínez Munuera
+3825840,2015/2016,2016-04-20,Valencia,Eibar,4,0,La Liga,Estadio de Mestalla,Xavier Estrada Fernández
+3825837,2015/2016,2016-04-19,Real Betis,Las Palmas,1,0,La Liga,Estadio Benito Villamarín,
+3825836,2015/2016,2016-04-17,Rayo Vallecano,Villarreal,2,1,La Liga,Estadio de Vallecas,Ignacio Iglesias Villanueva
+3825835,2015/2016,2016-04-17,Málaga,Athletic Club,0,1,La Liga,Estadio La Rosaleda,José María Sánchez Martínez
+3825834,2015/2016,2016-04-17,Atlético Madrid,Granada,3,0,La Liga,Estadio Vicente Calderón,Eduardo Prieto Iglesias
+3825906,2015/2016,2016-04-17,Sevilla,RC Deportivo La Coruña,1,1,La Liga,Estadio Ramón Sánchez Pizjuán,Santiago Jaime Latre
+3825897,2015/2016,2016-04-16,Eibar,Real Sociedad,2,1,La Liga,Estadio Municipal de Ipurúa,Mario Melero López
+3825889,2015/2016,2016-04-16,Celta Vigo,Real Betis,1,1,La Liga,Abanca-Balaídos,Ricardo De Burgos Bengoetxea
+3825833,2015/2016,2016-04-16,Getafe,Real Madrid,1,5,La Liga,Coliseum Alfonso Pérez,José Luis González González
+3825857,2015/2016,2016-04-15,Levante UD,Espanyol,2,1,La Liga,Estadio Ciudad de Valencia,Alejandro José Hernández Hernández
+3825863,2015/2016,2016-04-11,RC Deportivo La Coruña,Las Palmas,1,3,La Liga,Estadio Abanca-Riazor,Alfonso Álvarez Izquierdo
+3825829,2015/2016,2016-04-10,Athletic Club,Rayo Vallecano,1,0,La Liga,San Mamés Barria,Jesús Gil Manzano
+3825830,2015/2016,2016-04-10,Villarreal,Getafe,2,0,La Liga,Estadio de la Cerámica,Alberto Undiano Mallenco
+3825832,2015/2016,2016-04-10,Sporting Gijón,Celta Vigo,0,1,La Liga,Estadio Municipal El Molinón,Antonio Miguel Mateu Lahoz
+3825831,2015/2016,2016-04-10,Valencia,Sevilla,2,1,La Liga,Estadio de Mestalla,Iñaki Bikandi Garrido
+3825828,2015/2016,2016-04-09,Espanyol,Atlético Madrid,1,3,La Liga,RCDE Stadium,Ricardo De Burgos Bengoetxea
+267533,2015/2016,2016-04-02,Barcelona,Real Madrid,1,2,La Liga,Spotify Camp Nou,
+3825827,2015/2016,2016-04-09,Real Betis,Levante UD,1,0,La Liga,Estadio Benito Villamarín,Eduardo Prieto Iglesias
+3825826,2015/2016,2016-04-08,Granada,Málaga,0,0,La Liga,Estadio Nuevo Los Cármenes,Xavier Estrada Fernández
+3825825,2015/2016,2016-04-04,Levante UD,Sporting Gijón,0,0,La Liga,Estadio Ciudad de Valencia,Mario Melero López
+3825824,2015/2016,2016-04-03,Eibar,Villarreal,1,2,La Liga,Estadio Municipal de Ipurúa,Carlos del Cerro Grande
+3825823,2015/2016,2016-04-03,Sevilla,Real Sociedad,1,2,La Liga,Estadio Ramón Sánchez Pizjuán,Carlos Clos Gómez
+3825905,2015/2016,2016-04-03,Málaga,Espanyol,1,1,La Liga,Estadio La Rosaleda,Juan Martínez Munuera
+3825822,2015/2016,2016-04-02,Las Palmas,Valencia,2,1,La Liga,Estadio de Gran Canaria,Pedro Jesús Pérez Montero
+3825821,2015/2016,2016-03-20,Espanyol,Athletic Club,2,1,La Liga,RCDE Stadium,Eduardo Prieto Iglesias
+3825820,2015/2016,2016-03-20,Real Madrid,Sevilla,4,0,La Liga,Estadio Santiago Bernabéu,Xavier Estrada Fernández
+3825819,2015/2016,2016-03-20,Valencia,Celta Vigo,0,2,La Liga,Estadio de Mestalla,Alberto Undiano Mallenco
+3825818,2015/2016,2016-03-19,Real Sociedad,Las Palmas,0,1,La Liga,Reale Arena,Antonio Miguel Mateu Lahoz
+3825887,2015/2016,2016-03-19,Granada,Rayo Vallecano,2,2,La Liga,Estadio Nuevo Los Cármenes,Alejandro José Hernández Hernández
+3825907,2015/2016,2016-03-19,Sporting Gijón,Atlético Madrid,2,1,La Liga,Estadio Municipal El Molinón,Jesús Gil Manzano
+3825903,2015/2016,2016-03-19,Real Betis,Málaga,0,1,La Liga,Estadio Benito Villamarín,Carlos Clos Gómez
+3825816,2015/2016,2016-03-13,Sevilla,Villarreal,4,2,La Liga,Estadio Ramón Sánchez Pizjuán,Carlos Velasco Carballo
+3825815,2015/2016,2016-03-13,Levante UD,Valencia,1,0,La Liga,Estadio Ciudad de Valencia,Carlos del Cerro Grande
+3825858,2015/2016,2016-03-12,Rayo Vallecano,Eibar,1,1,La Liga,Estadio de Vallecas,Alfonso Álvarez Izquierdo
+3825813,2015/2016,2016-03-12,Atlético Madrid,RC Deportivo La Coruña,3,0,La Liga,Estadio Vicente Calderón,Mario Melero López
+3825814,2015/2016,2016-03-12,Celta Vigo,Real Sociedad,1,0,La Liga,Abanca-Balaídos,Juan Martínez Munuera
+3825812,2015/2016,2016-03-11,Málaga,Sporting Gijón,1,0,La Liga,Estadio La Rosaleda,Ricardo De Burgos Bengoetxea
+3825811,2015/2016,2016-03-07,Espanyol,Rayo Vallecano,2,1,La Liga,RCDE Stadium,David Fernández Borbalan
+3825807,2015/2016,2016-03-06,Valencia,Atlético Madrid,1,3,La Liga,Estadio de Mestalla,Alfonso Álvarez Izquierdo
+3825809,2015/2016,2016-03-06,Real Betis,Granada,2,0,La Liga,Estadio Benito Villamarín,Ignacio Iglesias Villanueva
+3825810,2015/2016,2016-03-06,Real Sociedad,Levante UD,1,1,La Liga,Reale Arena,Pedro Jesús Pérez Montero
+3825808,2015/2016,2016-03-06,Sporting Gijón,Athletic Club,0,2,La Liga,Estadio Municipal El Molinón,Carlos del Cerro Grande
+3825804,2015/2016,2016-03-05,RC Deportivo La Coruña,Málaga,3,3,La Liga,Estadio Abanca-Riazor,Carlos Velasco Carballo
+3825867,2015/2016,2016-03-05,Getafe,Sevilla,1,1,La Liga,Coliseum Alfonso Pérez,Eduardo Prieto Iglesias
+3825805,2015/2016,2016-03-05,Villarreal,Las Palmas,0,1,La Liga,Estadio de la Cerámica,Carlos Clos Gómez
+3825784,2015/2016,2016-02-21,Atlético Madrid,Villarreal,0,0,La Liga,Estadio Vicente Calderón,Eduardo Prieto Iglesias
+3825782,2015/2016,2016-02-21,Granada,Valencia,1,2,La Liga,Estadio Nuevo Los Cármenes,Iñaki Bikandi Garrido
+3825757,2015/2016,2016-01-31,Real Madrid,Espanyol,6,0,La Liga,Estadio Santiago Bernabéu,Alejandro José Hernández Hernández
+3825641,2015/2016,2015-10-26,Athletic Club,Sporting Gijón,3,0,La Liga,San Mamés Barria,Ignacio Iglesias Villanueva
+3825803,2015/2016,2016-03-03,Granada,Sporting Gijón,2,0,La Liga,Estadio Nuevo Los Cármenes,Xavier Estrada Fernández
+3825800,2015/2016,2016-03-02,Celta Vigo,Villarreal,0,0,La Liga,Abanca-Balaídos,Santiago Jaime Latre
+3825801,2015/2016,2016-03-02,Sevilla,Eibar,1,0,La Liga,Estadio Ramón Sánchez Pizjuán,Juan Martínez Munuera
+3825799,2015/2016,2016-03-02,Málaga,Valencia,1,2,La Liga,Estadio La Rosaleda,José Luis González González
+3825797,2015/2016,2016-03-02,Athletic Club,RC Deportivo La Coruña,4,1,La Liga,San Mamés Barria,Antonio Miguel Mateu Lahoz
+3825798,2015/2016,2016-03-02,Levante UD,Real Madrid,1,3,La Liga,Estadio Ciudad de Valencia,Ricardo De Burgos Bengoetxea
+3825796,2015/2016,2016-03-01,Las Palmas,Getafe,4,0,La Liga,Estadio de Gran Canaria,
+3825795,2015/2016,2016-03-01,Atlético Madrid,Real Sociedad,3,0,La Liga,Estadio Vicente Calderón,Alejandro José Hernández Hernández
+3825793,2015/2016,2016-02-28,Valencia,Athletic Club,0,3,La Liga,Estadio de Mestalla,Jesús Gil Manzano
+3825792,2015/2016,2016-02-28,RC Deportivo La Coruña,Granada,0,1,La Liga,Estadio Abanca-Riazor,Juan Martínez Munuera
+3825794,2015/2016,2016-02-28,Villarreal,Levante UD,3,0,La Liga,Estadio de la Cerámica,Alejandro José Hernández Hernández
+3825788,2015/2016,2016-02-27,Getafe,Celta Vigo,0,1,La Liga,Coliseum Alfonso Pérez,David Fernández Borbalan
+3825791,2015/2016,2016-02-27,Real Betis,Rayo Vallecano,2,2,La Liga,Estadio Benito Villamarín,Antonio Miguel Mateu Lahoz
+3825790,2015/2016,2016-02-27,Sporting Gijón,Espanyol,2,4,La Liga,Estadio Municipal El Molinón,Carlos Velasco Carballo
+3825787,2015/2016,2016-02-27,Real Madrid,Atlético Madrid,0,1,La Liga,Estadio Santiago Bernabéu,Carlos Clos Gómez
+3825789,2015/2016,2016-02-27,Real Sociedad,Málaga,1,1,La Liga,Reale Arena,Alberto Undiano Mallenco
+3825786,2015/2016,2016-02-26,Eibar,Las Palmas,0,1,La Liga,Estadio Municipal de Ipurúa,Pedro Jesús Pérez Montero
+3825781,2015/2016,2016-02-21,Rayo Vallecano,Sevilla,2,2,La Liga,Estadio de Vallecas,Xavier Estrada Fernández
+3825785,2015/2016,2016-02-21,Málaga,Real Madrid,1,1,La Liga,Estadio La Rosaleda,Ignacio Iglesias Villanueva
+3825783,2015/2016,2016-02-21,Athletic Club,Real Sociedad,0,1,La Liga,San Mamés Barria,José María Sánchez Martínez
+3825780,2015/2016,2016-02-20,Espanyol,RC Deportivo La Coruña,1,0,La Liga,RCDE Stadium,Ricardo De Burgos Bengoetxea
+3825779,2015/2016,2016-02-20,Celta Vigo,Eibar,3,2,La Liga,Abanca-Balaídos,Mario Melero López
+3825773,2015/2016,2016-02-14,Eibar,Levante UD,2,0,La Liga,Estadio Municipal de Ipurúa,Xavier Estrada Fernández
+3825776,2015/2016,2016-02-14,Sevilla,Las Palmas,2,0,La Liga,Estadio Ramón Sánchez Pizjuán,Eduardo Prieto Iglesias
+3825775,2015/2016,2016-02-14,Real Sociedad,Granada,3,0,La Liga,Reale Arena,José Luis González González
+3825769,2015/2016,2016-02-13,Villarreal,Málaga,1,0,La Liga,Estadio de la Cerámica,
+3825770,2015/2016,2016-02-13,Real Madrid,Athletic Club,4,2,La Liga,Estadio Santiago Bernabéu,Alfonso Álvarez Izquierdo
+3825768,2015/2016,2016-02-12,Sporting Gijón,Rayo Vallecano,2,2,La Liga,Estadio Municipal El Molinón,Carlos Clos Gómez
+3825736,2015/2016,2016-01-17,Valencia,Rayo Vallecano,2,2,La Liga,Estadio de Mestalla,Eduardo Prieto Iglesias
+3825731,2015/2016,2016-01-10,Las Palmas,Málaga,1,1,La Liga,Estadio de Gran Canaria,Ignacio Iglesias Villanueva
+3825685,2015/2016,2015-12-06,Sporting Gijón,Las Palmas,3,1,La Liga,Estadio Municipal El Molinón,Alberto Undiano Mallenco
+3825678,2015/2016,2015-11-29,Eibar,Real Madrid,0,2,La Liga,Estadio Municipal de Ipurúa,Jesús Gil Manzano
+3825643,2015/2016,2015-10-31,Real Madrid,Las Palmas,3,1,La Liga,Estadio Santiago Bernabéu,Santiago Jaime Latre
+3825642,2015/2016,2015-10-30,RC Deportivo La Coruña,Atlético Madrid,1,1,La Liga,Estadio Abanca-Riazor,Pedro Jesús Pérez Montero
+3825638,2015/2016,2015-10-25,Atlético Madrid,Valencia,2,1,La Liga,Estadio Vicente Calderón,Jesús Gil Manzano
+3825614,2015/2016,2015-10-03,Granada,RC Deportivo La Coruña,1,1,La Liga,Estadio Nuevo Los Cármenes,Iñaki Bikandi Garrido
+3825612,2015/2016,2015-09-27,Getafe,Levante UD,3,0,La Liga,Coliseum Alfonso Pérez,Santiago Jaime Latre
+3825607,2015/2016,2015-09-26,Villarreal,Atlético Madrid,1,0,La Liga,Estadio de la Cerámica,David Fernández Borbalan
+3825595,2015/2016,2015-09-20,Villarreal,Athletic Club,3,1,La Liga,Estadio de la Cerámica,Carlos Clos Gómez
+3825579,2015/2016,2015-08-30,Sevilla,Atlético Madrid,0,3,La Liga,Estadio Ramón Sánchez Pizjuán,Carlos Clos Gómez
+3825572,2015/2016,2015-08-29,Real Madrid,Real Betis,5,0,La Liga,Estadio Santiago Bernabéu,Alejandro José Hernández Hernández
+3825774,2015/2016,2016-02-14,Getafe,Atlético Madrid,0,1,La Liga,Coliseum Alfonso Pérez,Antonio Miguel Mateu Lahoz
+3825772,2015/2016,2016-02-13,Valencia,Espanyol,2,1,La Liga,Estadio de Mestalla,Carlos del Cerro Grande
+3825771,2015/2016,2016-02-13,RC Deportivo La Coruña,Real Betis,2,2,La Liga,Estadio Abanca-Riazor,Alberto Undiano Mallenco
+3825767,2015/2016,2016-02-08,Espanyol,Real Sociedad,0,5,La Liga,RCDE Stadium,Santiago Jaime Latre
+3825706,2015/2016,2015-12-30,Celta Vigo,Athletic Club,0,1,La Liga,Abanca-Balaídos,Pedro Jesús Pérez Montero
+3825712,2015/2016,2015-12-30,Getafe,RC Deportivo La Coruña,0,0,La Liga,Coliseum Alfonso Pérez,Alberto Undiano Mallenco
+3825708,2015/2016,2015-12-30,Levante UD,Málaga,0,1,La Liga,Estadio Ciudad de Valencia,Jesús Gil Manzano
+3825707,2015/2016,2015-12-30,Las Palmas,Granada,4,1,La Liga,Estadio de Gran Canaria,Santiago Jaime Latre
+3825705,2015/2016,2015-12-30,Eibar,Sporting Gijón,2,0,La Liga,Estadio Municipal de Ipurúa,Carlos Velasco Carballo
+3825711,2015/2016,2015-12-30,Rayo Vallecano,Atlético Madrid,0,2,La Liga,Estadio de Vallecas,José María Sánchez Martínez
+3825703,2015/2016,2015-12-20,Athletic Club,Levante UD,2,0,La Liga,San Mamés Barria,Alejandro José Hernández Hernández
+3825700,2015/2016,2015-12-20,Real Madrid,Rayo Vallecano,10,2,La Liga,Estadio Santiago Bernabéu,Ignacio Iglesias Villanueva
+3825701,2015/2016,2015-12-20,Málaga,Atlético Madrid,1,0,La Liga,Estadio La Rosaleda,Antonio Miguel Mateu Lahoz
+3825702,2015/2016,2015-12-20,Real Sociedad,Villarreal,0,2,La Liga,Reale Arena,Carlos del Cerro Grande
+3825704,2015/2016,2015-12-20,Granada,Celta Vigo,0,2,La Liga,Estadio Nuevo Los Cármenes,Juan Martínez Munuera
+3825891,2015/2016,2015-12-19,Espanyol,Las Palmas,1,0,La Liga,RCDE Stadium,Mario Melero López
+3825699,2015/2016,2015-12-19,Real Betis,Sevilla,0,0,La Liga,Estadio Benito Villamarín,Carlos Clos Gómez
+3825697,2015/2016,2015-12-19,Valencia,Getafe,2,2,La Liga,Estadio de Mestalla,David Fernández Borbalan
+3825698,2015/2016,2015-12-19,RC Deportivo La Coruña,Eibar,2,0,La Liga,Estadio Abanca-Riazor,Xavier Estrada Fernández
+3825694,2015/2016,2015-12-13,Eibar,Valencia,1,1,La Liga,Estadio Municipal de Ipurúa,José Luis González González
+3825693,2015/2016,2015-12-13,Atlético Madrid,Athletic Club,2,1,La Liga,Estadio Vicente Calderón,Juan Martínez Munuera
+3825696,2015/2016,2015-12-13,Rayo Vallecano,Málaga,1,2,La Liga,Estadio de Vallecas,Carlos Clos Gómez
+3825695,2015/2016,2015-12-13,Villarreal,Real Madrid,1,0,La Liga,Estadio de la Cerámica,Alberto Undiano Mallenco
+3825689,2015/2016,2015-12-12,Celta Vigo,Espanyol,1,0,La Liga,Abanca-Balaídos,David Fernández Borbalan
+3825690,2015/2016,2015-12-12,Las Palmas,Real Betis,1,0,La Liga,Estadio de Gran Canaria,Jesús Gil Manzano
+3825692,2015/2016,2015-12-12,Sevilla,Sporting Gijón,2,0,La Liga,Estadio Ramón Sánchez Pizjuán,Carlos del Cerro Grande
+3825691,2015/2016,2015-12-12,Levante UD,Granada,1,2,La Liga,Estadio Ciudad de Valencia,Iñaki Bikandi Garrido
+3825688,2015/2016,2015-12-11,Getafe,Real Sociedad,1,1,La Liga,Coliseum Alfonso Pérez,Pedro Jesús Pérez Montero
+3825687,2015/2016,2015-12-07,Espanyol,Levante UD,1,1,La Liga,RCDE Stadium,Carlos Velasco Carballo
+3825683,2015/2016,2015-12-06,Real Sociedad,Eibar,2,1,La Liga,Reale Arena,Mario Melero López
+3825686,2015/2016,2015-12-06,Athletic Club,Málaga,0,0,La Liga,San Mamés Barria,Alfonso Álvarez Izquierdo
+3825684,2015/2016,2015-12-06,Villarreal,Rayo Vallecano,2,1,La Liga,Estadio de la Cerámica,Xavier Estrada Fernández
+3825681,2015/2016,2015-12-05,Real Madrid,Getafe,4,1,La Liga,Estadio Santiago Bernabéu,Antonio Miguel Mateu Lahoz
+3825682,2015/2016,2015-12-05,Granada,Atlético Madrid,0,2,La Liga,Estadio Nuevo Los Cármenes,Eduardo Prieto Iglesias
+3825680,2015/2016,2015-12-05,RC Deportivo La Coruña,Sevilla,1,1,La Liga,Estadio Abanca-Riazor,Ricardo De Burgos Bengoetxea
+3825677,2015/2016,2015-11-29,Sevilla,Valencia,1,0,La Liga,Estadio Ramón Sánchez Pizjuán,Carlos Velasco Carballo
+3825675,2015/2016,2015-11-29,Rayo Vallecano,Athletic Club,0,3,La Liga,Estadio de Vallecas,Alejandro José Hernández Hernández
+3825676,2015/2016,2015-11-29,Getafe,Villarreal,2,0,La Liga,Coliseum Alfonso Pérez,José Luis González González
+3825674,2015/2016,2015-11-28,Atlético Madrid,Espanyol,1,0,La Liga,Estadio Vicente Calderón,Iñaki Bikandi Garrido
+3825673,2015/2016,2015-11-28,Las Palmas,RC Deportivo La Coruña,0,2,La Liga,Estadio de Gran Canaria,Carlos Clos Gómez
+3825671,2015/2016,2015-11-28,Celta Vigo,Sporting Gijón,2,1,La Liga,Abanca-Balaídos,Santiago Jaime Latre
+3825672,2015/2016,2015-11-28,Málaga,Granada,2,2,La Liga,Estadio La Rosaleda,Xavier Estrada Fernández
+3825670,2015/2016,2015-11-27,Levante UD,Real Betis,0,1,La Liga,Estadio Ciudad de Valencia,José María Sánchez Martínez
+3825669,2015/2016,2015-11-23,Getafe,Rayo Vallecano,1,1,La Liga,Coliseum Alfonso Pérez,Ricardo De Burgos Bengoetxea
+3825668,2015/2016,2015-11-22,Sporting Gijón,Levante UD,0,3,La Liga,Estadio Municipal El Molinón,Mario Melero López
+3825666,2015/2016,2015-11-22,Real Betis,Atlético Madrid,0,1,La Liga,Estadio Benito Villamarín,Santiago Jaime Latre
+3825665,2015/2016,2015-11-22,Granada,Athletic Club,2,0,La Liga,Estadio Nuevo Los Cármenes,Carlos del Cerro Grande
+3825667,2015/2016,2015-11-22,Villarreal,Eibar,1,1,La Liga,Estadio de la Cerámica,Eduardo Prieto Iglesias
+3825664,2015/2016,2015-11-21,Real Sociedad,Sevilla,2,0,La Liga,Reale Arena,Antonio Miguel Mateu Lahoz
+3825662,2015/2016,2015-11-21,RC Deportivo La Coruña,Celta Vigo,2,0,La Liga,Estadio Abanca-Riazor,Alfonso Álvarez Izquierdo
+3825888,2015/2016,2015-11-21,Valencia,Las Palmas,1,1,La Liga,Estadio de Mestalla,Pedro Jesús Pérez Montero
+3825663,2015/2016,2015-11-21,Espanyol,Málaga,2,0,La Liga,RCDE Stadium,Juan Martínez Munuera
+3825659,2015/2016,2015-11-08,Athletic Club,Espanyol,2,1,La Liga,San Mamés Barria,Alberto Undiano Mallenco
+3825658,2015/2016,2015-11-08,Atlético Madrid,Sporting Gijón,1,0,La Liga,Estadio Vicente Calderón,Xavier Estrada Fernández
+3825660,2015/2016,2015-11-08,Barcelona,Villarreal,3,0,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+3825661,2015/2016,2015-11-08,Sevilla,Real Madrid,3,2,La Liga,Estadio Ramón Sánchez Pizjuán,José Luis González González
+3825656,2015/2016,2015-11-07,Levante UD,RC Deportivo La Coruña,1,1,La Liga,Estadio Ciudad de Valencia,Carlos del Cerro Grande
+3825657,2015/2016,2015-11-07,Málaga,Real Betis,0,1,La Liga,Estadio La Rosaleda,Eduardo Prieto Iglesias
+3825652,2015/2016,2015-11-06,Las Palmas,Real Sociedad,2,0,La Liga,Estadio de Gran Canaria,Carlos Velasco Carballo
+3825623,2015/2016,2015-10-17,Valencia,Málaga,3,0,La Liga,Estadio de Mestalla,Alejandro José Hernández Hernández
+3825626,2015/2016,2015-10-17,Real Betis,Espanyol,1,3,La Liga,Estadio Benito Villamarín,Ricardo De Burgos Bengoetxea
+3825616,2015/2016,2015-10-03,Málaga,Real Sociedad,3,1,La Liga,Estadio La Rosaleda,Carlos del Cerro Grande
+3825608,2015/2016,2015-09-26,Eibar,Celta Vigo,1,1,La Liga,Estadio Municipal de Ipurúa,Pedro Jesús Pérez Montero
+3825601,2015/2016,2015-09-23,Rayo Vallecano,Sporting Gijón,2,1,La Liga,Estadio de Vallecas,Iñaki Bikandi Garrido
+3825899,2015/2016,2016-04-24,Getafe,Valencia,2,2,La Liga,Coliseum Alfonso Pérez,Ricardo De Burgos Bengoetxea
+3825852,2015/2016,2016-04-16,Las Palmas,Sporting Gijón,1,1,La Liga,Estadio de Gran Canaria,Alberto Undiano Mallenco
+3825647,2015/2016,2015-10-31,Valencia,Levante UD,3,0,La Liga,Estadio de Mestalla,Ricardo De Burgos Bengoetxea
+3825637,2015/2016,2015-10-25,Barcelona,Eibar,3,1,La Liga,Spotify Camp Nou,Carlos del Cerro Grande
+3825628,2015/2016,2015-10-18,Getafe,Las Palmas,4,0,La Liga,Coliseum Alfonso Pérez,David Fernández Borbalan
+3825619,2015/2016,2015-10-04,Levante UD,Villarreal,1,0,La Liga,Estadio Ciudad de Valencia,Alfonso Álvarez Izquierdo
+3825618,2015/2016,2015-10-03,Las Palmas,Eibar,0,2,La Liga,Estadio de Gran Canaria,Antonio Miguel Mateu Lahoz
+3825611,2015/2016,2015-09-27,RC Deportivo La Coruña,Espanyol,3,0,La Liga,Estadio Abanca-Riazor,José María Sánchez Martínez
+3825609,2015/2016,2015-09-27,Real Sociedad,Athletic Club,0,0,La Liga,Reale Arena,Carlos Velasco Carballo
+3825598,2015/2016,2015-09-22,Atlético Madrid,Getafe,2,0,La Liga,Estadio Vicente Calderón,Alfonso Álvarez Izquierdo
+3825584,2015/2016,2015-09-13,Granada,Villarreal,1,3,La Liga,Estadio Nuevo Los Cármenes,Jesús Gil Manzano
+3825570,2015/2016,2015-08-24,Granada,Eibar,1,3,La Liga,Estadio Nuevo Los Cármenes,Ignacio Iglesias Villanueva
+3825562,2015/2016,2015-08-21,Málaga,Sevilla,0,0,La Liga,Estadio La Rosaleda,Alfonso Álvarez Izquierdo
+3825904,2015/2016,2016-05-08,Eibar,Real Betis,1,1,La Liga,Estadio Municipal de Ipurúa,Juan Martínez Munuera
+3825901,2015/2016,2016-05-08,Real Madrid,Valencia,3,2,La Liga,Estadio Santiago Bernabéu,David Fernández Borbalan
+3825898,2015/2016,2016-04-02,Celta Vigo,RC Deportivo La Coruña,1,1,La Liga,Abanca-Balaídos,David Fernández Borbalan
+3825893,2015/2016,2016-04-20,Real Madrid,Villarreal,3,0,La Liga,Estadio Santiago Bernabéu,Carlos Clos Gómez
+3825892,2015/2016,2015-09-22,Granada,Real Sociedad,0,3,La Liga,Estadio Nuevo Los Cármenes,Xavier Estrada Fernández
+3825886,2015/2016,2016-04-23,Rayo Vallecano,Real Madrid,2,3,La Liga,Estadio de Vallecas,Alejandro José Hernández Hernández
+3825885,2015/2016,2016-04-01,Rayo Vallecano,Getafe,2,0,La Liga,Estadio de Vallecas,Santiago Jaime Latre
+3825881,2015/2016,2016-03-14,Granada,Espanyol,1,1,La Liga,Estadio Nuevo Los Cármenes,José Luis González González
+3825880,2015/2016,2016-03-19,RC Deportivo La Coruña,Levante UD,2,1,La Liga,Estadio Abanca-Riazor,Iñaki Bikandi Garrido
+3825879,2015/2016,2016-03-13,Las Palmas,Real Madrid,1,2,La Liga,Estadio de Gran Canaria,David Fernández Borbalan
+3825878,2015/2016,2016-04-30,Atlético Madrid,Rayo Vallecano,1,0,La Liga,Estadio Vicente Calderón,José María Sánchez Martínez
+3825877,2015/2016,2016-04-03,Athletic Club,Granada,1,1,La Liga,San Mamés Barria,Carlos Velasco Carballo
+3825874,2015/2016,2015-10-24,Sevilla,Getafe,5,0,La Liga,Estadio Ramón Sánchez Pizjuán,Iñaki Bikandi Garrido
+3825873,2015/2016,2016-05-01,Valencia,Villarreal,0,2,La Liga,Estadio de Mestalla,Carlos del Cerro Grande
+3825872,2015/2016,2016-04-02,Atlético Madrid,Real Betis,5,1,La Liga,Estadio Vicente Calderón,José Luis González González
+3825870,2015/2016,2016-05-01,Athletic Club,Celta Vigo,2,1,La Liga,San Mamés Barria,Xavier Estrada Fernández
+3825868,2015/2016,2016-04-25,Celta Vigo,Granada,2,1,La Liga,Abanca-Balaídos,Jesús Gil Manzano
+3825866,2015/2016,2016-05-08,Las Palmas,Athletic Club,0,0,La Liga,Estadio de Gran Canaria,Pedro Jesús Pérez Montero
+3825865,2015/2016,2016-05-08,Getafe,Sporting Gijón,1,1,La Liga,Coliseum Alfonso Pérez,Alfonso Álvarez Izquierdo
+3825864,2015/2016,2016-04-30,Real Sociedad,Real Madrid,0,1,La Liga,Reale Arena,Alberto Undiano Mallenco
+3825862,2015/2016,2016-04-19,Espanyol,Celta Vigo,1,1,La Liga,RCDE Stadium,Eduardo Prieto Iglesias
+3825861,2015/2016,2016-05-08,Real Sociedad,Rayo Vallecano,2,1,La Liga,Reale Arena,Santiago Jaime Latre
+3825859,2015/2016,2016-04-30,Granada,Las Palmas,3,2,La Liga,Estadio Nuevo Los Cármenes,José Luis González González
+3825856,2015/2016,2016-04-09,Real Madrid,Eibar,4,0,La Liga,Estadio Santiago Bernabéu,José María Sánchez Martínez
+3825854,2015/2016,2016-04-29,Sporting Gijón,Eibar,2,0,La Liga,Estadio Municipal El Molinón,Alejandro José Hernández Hernández
+3825853,2015/2016,2016-05-08,Sevilla,Granada,1,4,La Liga,Estadio Ramón Sánchez Pizjuán,Alberto Undiano Mallenco
+3825851,2015/2016,2016-05-08,Villarreal,RC Deportivo La Coruña,0,2,La Liga,Estadio de la Cerámica,Xavier Estrada Fernández
+3825850,2015/2016,2016-05-08,Celta Vigo,Málaga,1,0,La Liga,Abanca-Balaídos,Carlos del Cerro Grande
+3825845,2015/2016,2016-05-01,Espanyol,Sevilla,1,0,La Liga,RCDE Stadium,Juan Martínez Munuera
+3825844,2015/2016,2016-03-13,Athletic Club,Real Betis,3,1,La Liga,San Mamés Barria,Santiago Jaime Latre
+3825806,2015/2016,2016-03-05,Real Madrid,Celta Vigo,7,1,La Liga,Estadio Santiago Bernabéu,Jesús Gil Manzano
+3825802,2015/2016,2016-03-03,Espanyol,Real Betis,0,3,La Liga,RCDE Stadium,José María Sánchez Martínez
+3825679,2015/2016,2015-12-05,Real Betis,Celta Vigo,1,1,La Liga,Estadio Benito Villamarín,Alejandro José Hernández Hernández
+3825655,2015/2016,2015-11-07,Rayo Vallecano,Granada,2,1,La Liga,Estadio de Vallecas,Jesús Gil Manzano
+3825654,2015/2016,2015-11-07,Celta Vigo,Valencia,1,5,La Liga,Abanca-Balaídos,Iñaki Bikandi Garrido
+3825653,2015/2016,2015-11-07,Eibar,Getafe,3,1,La Liga,Estadio Municipal de Ipurúa,Ignacio Iglesias Villanueva
+3825651,2015/2016,2015-11-01,Espanyol,Granada,1,1,La Liga,RCDE Stadium,Alejandro José Hernández Hernández
+3825650,2015/2016,2015-11-01,Real Betis,Athletic Club,1,3,La Liga,Estadio Benito Villamarín,José Luis González González
+3825649,2015/2016,2015-11-01,Sporting Gijón,Málaga,1,0,La Liga,Estadio Municipal El Molinón,Antonio Miguel Mateu Lahoz
+3825648,2015/2016,2015-11-01,Eibar,Rayo Vallecano,1,0,La Liga,Estadio Municipal de Ipurúa,Alfonso Álvarez Izquierdo
+3825765,2015/2016,2016-02-07,Celta Vigo,Sevilla,1,1,La Liga,Abanca-Balaídos,Carlos Velasco Carballo
+3825766,2015/2016,2016-02-07,Real Betis,Valencia,1,0,La Liga,Estadio Benito Villamarín,José María Sánchez Martínez
+3825764,2015/2016,2016-02-07,Granada,Real Madrid,1,2,La Liga,Estadio Nuevo Los Cármenes,Jesús Gil Manzano
+3825760,2015/2016,2016-02-06,Atlético Madrid,Eibar,3,1,La Liga,Estadio Vicente Calderón,David Fernández Borbalan
+3825763,2015/2016,2016-02-06,Rayo Vallecano,Las Palmas,2,0,La Liga,Estadio de Vallecas,Ignacio Iglesias Villanueva
+3825761,2015/2016,2016-02-06,Athletic Club,Villarreal,0,0,La Liga,San Mamés Barria,Mario Melero López
+3825762,2015/2016,2016-02-06,Sporting Gijón,RC Deportivo La Coruña,1,1,La Liga,Estadio Municipal El Molinón,Alejandro José Hernández Hernández
+3825759,2015/2016,2016-02-05,Málaga,Getafe,3,0,La Liga,Estadio La Rosaleda,Juan Martínez Munuera
+3825758,2015/2016,2016-02-01,RC Deportivo La Coruña,Rayo Vallecano,2,2,La Liga,Estadio Abanca-Riazor,Iñaki Bikandi Garrido
+3825756,2015/2016,2016-01-31,Sevilla,Levante UD,3,1,La Liga,Estadio Ramón Sánchez Pizjuán,Alfonso Álvarez Izquierdo
+3825755,2015/2016,2016-01-31,Valencia,Sporting Gijón,0,1,La Liga,Estadio de Mestalla,José Luis González González
+3825754,2015/2016,2016-01-31,Las Palmas,Celta Vigo,2,1,La Liga,Estadio de Gran Canaria,José María Sánchez Martínez
+3825750,2015/2016,2016-01-30,Real Sociedad,Real Betis,2,1,La Liga,Reale Arena,Eduardo Prieto Iglesias
+3825752,2015/2016,2016-01-30,Eibar,Málaga,1,2,La Liga,Estadio Municipal de Ipurúa,Antonio Miguel Mateu Lahoz
+3825751,2015/2016,2016-01-30,Getafe,Athletic Club,0,1,La Liga,Coliseum Alfonso Pérez,Xavier Estrada Fernández
+3825753,2015/2016,2016-01-30,Villarreal,Granada,1,0,La Liga,Estadio de la Cerámica,Carlos del Cerro Grande
+3825749,2015/2016,2016-01-25,Levante UD,Las Palmas,3,2,La Liga,Estadio Ciudad de Valencia,Carlos Velasco Carballo
+3825747,2015/2016,2016-01-24,Athletic Club,Eibar,5,2,La Liga,San Mamés Barria,Jesús Gil Manzano
+3825748,2015/2016,2016-01-24,Atlético Madrid,Sevilla,0,0,La Liga,Estadio Vicente Calderón,Ignacio Iglesias Villanueva
+3825745,2015/2016,2016-01-24,RC Deportivo La Coruña,Valencia,1,1,La Liga,Estadio Abanca-Riazor,Mario Melero López
+3825746,2015/2016,2016-01-24,Real Betis,Real Madrid,1,1,La Liga,Estadio Benito Villamarín,Juan Martínez Munuera
+3825743,2015/2016,2016-01-23,Rayo Vallecano,Celta Vigo,3,0,La Liga,Estadio de Vallecas,Santiago Jaime Latre
+3825744,2015/2016,2016-01-23,Espanyol,Villarreal,2,2,La Liga,RCDE Stadium,Pedro Jesús Pérez Montero
+3825742,2015/2016,2016-01-23,Granada,Getafe,3,2,La Liga,Estadio Nuevo Los Cármenes,Ricardo De Burgos Bengoetxea
+3825741,2015/2016,2016-01-22,Sporting Gijón,Real Sociedad,5,1,La Liga,Estadio Municipal El Molinón,David Fernández Borbalan
+3825739,2015/2016,2016-01-17,Real Madrid,Sporting Gijón,5,1,La Liga,Estadio Santiago Bernabéu,Alberto Undiano Mallenco
+3825738,2015/2016,2016-01-17,Las Palmas,Atlético Madrid,0,3,La Liga,Estadio de Gran Canaria,Iñaki Bikandi Garrido
+3825737,2015/2016,2016-01-17,Getafe,Espanyol,3,1,La Liga,Coliseum Alfonso Pérez,Carlos Clos Gómez
+3825734,2015/2016,2016-01-16,Real Sociedad,RC Deportivo La Coruña,1,1,La Liga,Reale Arena,Juan Martínez Munuera
+3825733,2015/2016,2016-01-16,Sevilla,Málaga,2,1,La Liga,Estadio Ramón Sánchez Pizjuán,Xavier Estrada Fernández
+3825732,2015/2016,2016-01-16,Celta Vigo,Levante UD,4,3,La Liga,Abanca-Balaídos,Carlos del Cerro Grande
+3825735,2015/2016,2016-01-16,Villarreal,Real Betis,0,0,La Liga,Estadio de la Cerámica,José Luis González González
+3825729,2015/2016,2016-01-10,Villarreal,Sporting Gijón,2,0,La Liga,Estadio de la Cerámica,Jesús Gil Manzano
+3825728,2015/2016,2016-01-10,Celta Vigo,Atlético Madrid,0,2,La Liga,Abanca-Balaídos,Ricardo De Burgos Bengoetxea
+3825730,2015/2016,2016-01-10,Real Sociedad,Valencia,2,0,La Liga,Reale Arena,Alejandro José Hernández Hernández
+3825727,2015/2016,2016-01-10,Eibar,Espanyol,2,1,La Liga,Estadio Municipal de Ipurúa,Santiago Jaime Latre
+3825723,2015/2016,2016-01-09,Levante UD,Rayo Vallecano,2,1,La Liga,Estadio Ciudad de Valencia,Mario Melero López
+3825726,2015/2016,2016-01-09,Sevilla,Athletic Club,2,0,La Liga,Estadio Ramón Sánchez Pizjuán,Eduardo Prieto Iglesias
+3825725,2015/2016,2016-01-09,Getafe,Real Betis,1,0,La Liga,Coliseum Alfonso Pérez,Alfonso Álvarez Izquierdo
+3825724,2015/2016,2016-01-09,Real Madrid,RC Deportivo La Coruña,5,0,La Liga,Estadio Santiago Bernabéu,Pedro Jesús Pérez Montero
+3825722,2015/2016,2016-01-04,Sporting Gijón,Getafe,1,2,La Liga,Estadio Municipal El Molinón,Xavier Estrada Fernández
+3825716,2015/2016,2016-01-03,Rayo Vallecano,Real Sociedad,2,2,La Liga,Estadio de Vallecas,Antonio Miguel Mateu Lahoz
+3825719,2015/2016,2016-01-03,Athletic Club,Las Palmas,2,2,La Liga,San Mamés Barria,Carlos del Cerro Grande
+3825720,2015/2016,2016-01-03,Real Betis,Eibar,0,4,La Liga,Estadio Benito Villamarín,Eduardo Prieto Iglesias
+3825717,2015/2016,2016-01-03,Granada,Sevilla,2,1,La Liga,Estadio Nuevo Los Cármenes,Alberto Undiano Mallenco
+3825721,2015/2016,2016-01-03,RC Deportivo La Coruña,Villarreal,1,2,La Liga,Estadio Abanca-Riazor,David Fernández Borbalan
+3825718,2015/2016,2016-01-03,Valencia,Real Madrid,2,2,La Liga,Estadio de Mestalla,José María Sánchez Martínez
+3825715,2015/2016,2016-01-02,Málaga,Celta Vigo,2,0,La Liga,Estadio La Rosaleda,Iñaki Bikandi Garrido
+3825714,2015/2016,2016-01-02,Atlético Madrid,Levante UD,1,0,La Liga,Estadio Vicente Calderón,Carlos Clos Gómez
+3825713,2015/2016,2015-12-31,Villarreal,Valencia,1,0,La Liga,Estadio de la Cerámica,Alfonso Álvarez Izquierdo
+3825710,2015/2016,2015-12-30,Real Madrid,Real Sociedad,3,1,La Liga,Estadio Santiago Bernabéu,José Luis González González
+3825709,2015/2016,2015-12-30,Sevilla,Espanyol,2,0,La Liga,Estadio Ramón Sánchez Pizjuán,Ignacio Iglesias Villanueva
+3825646,2015/2016,2015-10-31,Villarreal,Sevilla,2,1,La Liga,Estadio de la Cerámica,José María Sánchez Martínez
+3825645,2015/2016,2015-10-31,Getafe,Barcelona,0,2,La Liga,Coliseum Alfonso Pérez,Juan Martínez Munuera
+3825644,2015/2016,2015-10-31,Real Sociedad,Celta Vigo,2,3,La Liga,Reale Arena,David Fernández Borbalan
+3825640,2015/2016,2015-10-25,Levante UD,Real Sociedad,0,4,La Liga,Estadio Ciudad de Valencia,Alberto Undiano Mallenco
+3825639,2015/2016,2015-10-25,Las Palmas,Villarreal,0,0,La Liga,Estadio de Gran Canaria,Xavier Estrada Fernández
+3825636,2015/2016,2015-10-24,Málaga,RC Deportivo La Coruña,2,0,La Liga,Estadio La Rosaleda,Carlos Velasco Carballo
+3825635,2015/2016,2015-10-24,Celta Vigo,Real Madrid,1,3,La Liga,Abanca-Balaídos,Carlos Clos Gómez
+3825634,2015/2016,2015-10-24,Granada,Real Betis,1,1,La Liga,Estadio Nuevo Los Cármenes,Antonio Miguel Mateu Lahoz
+3825633,2015/2016,2015-10-23,Rayo Vallecano,Espanyol,3,0,La Liga,Estadio de Vallecas,Eduardo Prieto Iglesias
+3825632,2015/2016,2015-10-19,Sporting Gijón,Granada,3,3,La Liga,Estadio Municipal El Molinón,Alfonso Álvarez Izquierdo
+3825631,2015/2016,2015-10-18,Real Sociedad,Atlético Madrid,0,2,La Liga,Reale Arena,Ignacio Iglesias Villanueva
+3825630,2015/2016,2015-10-18,RC Deportivo La Coruña,Athletic Club,2,2,La Liga,Estadio Abanca-Riazor,Santiago Jaime Latre
+3825629,2015/2016,2015-10-18,Villarreal,Celta Vigo,1,2,La Liga,Estadio de la Cerámica,José Luis González González
+3825627,2015/2016,2015-10-17,Barcelona,Rayo Vallecano,5,2,La Liga,Spotify Camp Nou,Pedro Jesús Pérez Montero
+3825625,2015/2016,2015-10-17,Real Madrid,Levante UD,3,0,La Liga,Estadio Santiago Bernabéu,José María Sánchez Martínez
+3825624,2015/2016,2015-10-17,Eibar,Sevilla,1,1,La Liga,Estadio Municipal de Ipurúa,Juan Martínez Munuera
+3825622,2015/2016,2015-10-04,Athletic Club,Valencia,3,1,La Liga,San Mamés Barria,Xavier Estrada Fernández
+3825621,2015/2016,2015-10-04,Atlético Madrid,Real Madrid,1,1,La Liga,Estadio Vicente Calderón,Alberto Undiano Mallenco
+3825620,2015/2016,2015-10-04,Rayo Vallecano,Real Betis,0,2,La Liga,Estadio de Vallecas,Ignacio Iglesias Villanueva
+3825617,2015/2016,2015-10-03,Sevilla,Barcelona,2,1,La Liga,Estadio Ramón Sánchez Pizjuán,Jesús Gil Manzano
+3825615,2015/2016,2015-10-03,Espanyol,Sporting Gijón,1,2,La Liga,RCDE Stadium,Carlos Clos Gómez
+3825613,2015/2016,2015-10-02,Celta Vigo,Getafe,0,0,La Liga,Abanca-Balaídos,Eduardo Prieto Iglesias
+3825610,2015/2016,2015-09-27,Sporting Gijón,Real Betis,1,2,La Liga,Estadio Municipal El Molinón,Juan Martínez Munuera
+3825606,2015/2016,2015-09-26,Real Madrid,Málaga,0,0,La Liga,Estadio Santiago Bernabéu,José Luis González González
+3825605,2015/2016,2015-09-26,Sevilla,Rayo Vallecano,3,2,La Liga,Estadio Ramón Sánchez Pizjuán,Alejandro José Hernández Hernández
+3825604,2015/2016,2015-09-25,Valencia,Granada,1,0,La Liga,Estadio de Mestalla,Carlos Clos Gómez
+3825603,2015/2016,2015-09-24,Real Betis,RC Deportivo La Coruña,1,2,La Liga,Estadio Benito Villamarín,Jesús Gil Manzano
+3825602,2015/2016,2015-09-23,Athletic Club,Real Madrid,1,2,La Liga,San Mamés Barria,Antonio Miguel Mateu Lahoz
+3825600,2015/2016,2015-09-23,Málaga,Villarreal,0,1,La Liga,Estadio La Rosaleda,Ricardo De Burgos Bengoetxea
+3825599,2015/2016,2015-09-22,Espanyol,Valencia,1,0,La Liga,RCDE Stadium,Ignacio Iglesias Villanueva
+3825597,2015/2016,2015-09-20,Las Palmas,Rayo Vallecano,0,1,La Liga,Estadio de Gran Canaria,José Luis González González
+3825596,2015/2016,2015-09-20,RC Deportivo La Coruña,Sporting Gijón,2,3,La Liga,Estadio Abanca-Riazor,Eduardo Prieto Iglesias
+3825594,2015/2016,2015-09-20,Sevilla,Celta Vigo,1,2,La Liga,Estadio Ramón Sánchez Pizjuán,Santiago Jaime Latre
+3825593,2015/2016,2015-09-19,Eibar,Atlético Madrid,0,2,La Liga,Estadio Municipal de Ipurúa,Alejandro José Hernández Hernández
+3825592,2015/2016,2015-09-19,Real Sociedad,Espanyol,2,3,La Liga,Reale Arena,Pedro Jesús Pérez Montero
+3825591,2015/2016,2015-09-19,Valencia,Real Betis,0,0,La Liga,Estadio de Mestalla,Carlos Velasco Carballo
+3825590,2015/2016,2015-09-19,Real Madrid,Granada,1,0,La Liga,Estadio Santiago Bernabéu,Juan Martínez Munuera
+3825589,2015/2016,2015-09-18,Getafe,Málaga,1,0,La Liga,Coliseum Alfonso Pérez,José María Sánchez Martínez
+3825588,2015/2016,2015-09-14,Rayo Vallecano,RC Deportivo La Coruña,1,3,La Liga,Estadio de Vallecas,Ricardo De Burgos Bengoetxea
+3825587,2015/2016,2015-09-13,Athletic Club,Getafe,3,1,La Liga,San Mamés Barria,Pedro Jesús Pérez Montero
+3825586,2015/2016,2015-09-13,Málaga,Eibar,0,0,La Liga,Estadio La Rosaleda,Alberto Undiano Mallenco
+3825585,2015/2016,2015-09-13,Celta Vigo,Las Palmas,3,3,La Liga,Abanca-Balaídos,Xavier Estrada Fernández
+3825583,2015/2016,2015-09-12,Sporting Gijón,Valencia,0,1,La Liga,Estadio Municipal El Molinón,Carlos del Cerro Grande
+3825582,2015/2016,2015-09-12,Real Betis,Real Sociedad,1,0,La Liga,Estadio Benito Villamarín,Alfonso Álvarez Izquierdo
+3825581,2015/2016,2015-09-12,Espanyol,Real Madrid,0,6,La Liga,RCDE Stadium,Iñaki Bikandi Garrido
+3825580,2015/2016,2015-09-11,Levante UD,Sevilla,1,1,La Liga,Estadio Ciudad de Valencia,Ignacio Iglesias Villanueva
+3825578,2015/2016,2015-08-30,Eibar,Athletic Club,2,0,La Liga,Estadio Municipal de Ipurúa,David Fernández Borbalan
+3825577,2015/2016,2015-08-30,Getafe,Granada,1,2,La Liga,Coliseum Alfonso Pérez,Eduardo Prieto Iglesias
+3825576,2015/2016,2015-08-30,Valencia,RC Deportivo La Coruña,1,1,La Liga,Estadio de Mestalla,José Luis González González
+3825575,2015/2016,2015-08-30,Las Palmas,Levante UD,0,0,La Liga,Estadio de Gran Canaria,Pedro Jesús Pérez Montero
+3825574,2015/2016,2015-08-29,Celta Vigo,Rayo Vallecano,3,0,La Liga,Abanca-Balaídos,Juan Martínez Munuera
+3825573,2015/2016,2015-08-29,Real Sociedad,Sporting Gijón,0,0,La Liga,Reale Arena,José María Sánchez Martínez
+3825571,2015/2016,2015-08-28,Villarreal,Espanyol,3,1,La Liga,Estadio de la Cerámica,Carlos Velasco Carballo
+3825569,2015/2016,2015-08-23,Levante UD,Celta Vigo,1,2,La Liga,Estadio Ciudad de Valencia,Ricardo De Burgos Bengoetxea
+3825568,2015/2016,2015-08-23,Real Betis,Villarreal,1,1,La Liga,Estadio Benito Villamarín,Iñaki Bikandi Garrido
+3825567,2015/2016,2015-08-23,Sporting Gijón,Real Madrid,0,0,La Liga,Estadio Municipal El Molinón,Xavier Estrada Fernández
+3825566,2015/2016,2015-08-22,Rayo Vallecano,Valencia,0,0,La Liga,Estadio de Vallecas,Alberto Undiano Mallenco
+3825565,2015/2016,2015-08-22,Espanyol,Getafe,1,0,La Liga,RCDE Stadium,Jesús Gil Manzano
+3825564,2015/2016,2015-08-22,RC Deportivo La Coruña,Real Sociedad,0,0,La Liga,Estadio Abanca-Riazor,Antonio Miguel Mateu Lahoz
+3825563,2015/2016,2015-08-22,Atlético Madrid,Las Palmas,1,0,La Liga,Estadio Vicente Calderón,Eduardo Prieto Iglesias
+266498,2015/2016,2016-03-12,Barcelona,Getafe,6,0,La Liga,Spotify Camp Nou,Pedro Jesús Pérez Montero
+266986,2015/2016,2016-04-30,Real Betis,Barcelona,0,2,La Liga,Estadio Benito Villamarín,Antonio Miguel Mateu Lahoz
+266310,2015/2016,2016-04-20,RC Deportivo La Coruña,Barcelona,0,8,La Liga,Estadio Abanca-Riazor,
+267576,2015/2016,2016-01-30,Barcelona,Atlético Madrid,2,1,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+266653,2015/2016,2016-03-03,Rayo Vallecano,Barcelona,1,5,La Liga,Estadio de Vallecas,
+265944,2015/2016,2016-04-23,Barcelona,Sporting Gijón,6,0,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+265894,2015/2016,2016-01-23,Málaga,Barcelona,1,2,La Liga,Estadio La Rosaleda,Carlos Clos Gómez
+265958,2015/2016,2016-05-08,Barcelona,Espanyol,5,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+267611,2015/2016,2015-09-26,Barcelona,Las Palmas,2,1,La Liga,Spotify Camp Nou,
+267422,2015/2016,2015-08-29,Barcelona,Málaga,1,0,La Liga,Spotify Camp Nou,
+266236,2015/2016,2015-08-23,Athletic Club,Barcelona,0,1,La Liga,San Mamés Barria,
+267274,2015/2016,2015-12-05,Valencia,Barcelona,1,1,La Liga,Estadio de Mestalla,
+266961,2015/2016,2015-12-12,Barcelona,RC Deportivo La Coruña,2,2,La Liga,Spotify Camp Nou,
+266885,2015/2016,2015-11-28,Barcelona,Real Sociedad,4,0,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+266815,2015/2016,2016-02-17,Sporting Gijón,Barcelona,1,3,La Liga,Estadio Municipal El Molinón,
+267506,2015/2016,2016-05-14,Granada,Barcelona,0,3,La Liga,Estadio Nuevo Los Cármenes,
+266664,2015/2016,2016-04-09,Real Sociedad,Barcelona,1,0,La Liga,Reale Arena,Ignacio Iglesias Villanueva
+266106,2015/2016,2016-03-20,Villarreal,Barcelona,2,2,La Liga,Estadio de la Cerámica,
+266670,2015/2016,2016-01-02,Espanyol,Barcelona,0,0,La Liga,RCDE Stadium,José Luis González González
+266149,2015/2016,2016-01-17,Barcelona,Athletic Club,6,0,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+266620,2015/2016,2016-01-09,Barcelona,Granada,4,0,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+266056,2015/2016,2016-03-06,Eibar,Barcelona,0,4,La Liga,Estadio Municipal de Ipurúa,Alberto Undiano Mallenco
+267327,2015/2016,2015-12-30,Barcelona,Real Betis,4,0,La Liga,Spotify Camp Nou,
+266166,2015/2016,2015-09-12,Atlético Madrid,Barcelona,1,2,La Liga,Estadio Vicente Calderón,Antonio Miguel Mateu Lahoz
+266160,2015/2016,2016-02-07,Levante UD,Barcelona,0,2,La Liga,Estadio Ciudad de Valencia,Pedro Jesús Pérez Montero
+265839,2015/2016,2016-02-28,Barcelona,Sevilla,2,1,La Liga,Spotify Camp Nou,
+266424,2015/2016,2015-11-21,Real Madrid,Barcelona,0,4,La Liga,Estadio Santiago Bernabéu,David Fernández Borbalan
+266467,2015/2016,2015-09-23,Celta Vigo,Barcelona,4,1,La Liga,Abanca-Balaídos,Alberto Undiano Mallenco
+267273,2015/2016,2016-02-20,Las Palmas,Barcelona,1,2,La Liga,Estadio de Gran Canaria,
+266490,2015/2016,2015-09-20,Barcelona,Levante UD,4,1,La Liga,Spotify Camp Nou,David Fernández Borbalan
+266254,2015/2016,2016-02-14,Barcelona,Celta Vigo,6,1,La Liga,Spotify Camp Nou,
+266557,2015/2016,2016-04-17,Barcelona,Valencia,1,2,La Liga,Spotify Camp Nou,David Fernández Borbalan
+267183,2014/2015,2015-03-22,Barcelona,Real Madrid,2,1,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+265835,2014/2015,2014-11-22,Barcelona,Sevilla,5,1,La Liga,Spotify Camp Nou,
+266838,2014/2015,2014-09-24,Málaga,Barcelona,0,0,La Liga,Estadio La Rosaleda,
+265963,2014/2015,2015-04-28,Barcelona,Getafe,6,0,La Liga,Spotify Camp Nou,David Fernández Borbalan
+266117,2014/2015,2014-09-27,Barcelona,Granada,6,0,La Liga,Spotify Camp Nou,
+266916,2014/2015,2015-03-08,Barcelona,Rayo Vallecano,6,1,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+267197,2014/2015,2015-05-23,Barcelona,RC Deportivo La Coruña,2,2,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+70264,2014/2015,2014-12-13,Getafe,Barcelona,0,0,La Liga,Coliseum Alfonso Pérez,
+70273,2014/2015,2014-09-13,Barcelona,Athletic Club,2,0,La Liga,Spotify Camp Nou,David Fernández Borbalan
+267301,2014/2015,2014-11-01,Barcelona,Celta Vigo,0,1,La Liga,Spotify Camp Nou,
+265896,2014/2015,2014-10-18,Barcelona,Eibar,3,0,La Liga,Spotify Camp Nou,José Teixeira
+265866,2014/2015,2015-05-02,Córdoba CF,Barcelona,0,8,La Liga,Estadio Nuevo Arcángel,Carlos Clos Gómez
+267400,2014/2015,2015-04-08,Barcelona,Almería,4,0,La Liga,Spotify Camp Nou,
+266406,2014/2015,2014-08-31,Villarreal,Barcelona,0,1,La Liga,Estadio de la Cerámica,Carlos Velasco Carballo
+267085,2014/2015,2014-10-25,Real Madrid,Barcelona,3,1,La Liga,Estadio Santiago Bernabéu,Jesús Gil Manzano
+267561,2014/2015,2014-10-04,Rayo Vallecano,Barcelona,0,2,La Liga,Estadio de Vallecas,Antonio Miguel Mateu Lahoz
+266148,2014/2015,2015-02-21,Barcelona,Málaga,0,1,La Liga,Spotify Camp Nou,
+266045,2014/2015,2015-05-09,Barcelona,Real Sociedad,2,0,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+70303,2014/2015,2015-01-11,Barcelona,Atlético Madrid,3,1,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+266240,2014/2015,2015-01-04,Real Sociedad,Barcelona,1,0,La Liga,Reale Arena,
+267597,2014/2015,2015-02-01,Barcelona,Villarreal,3,2,La Liga,Spotify Camp Nou,
+266794,2014/2015,2015-01-24,Elche,Barcelona,0,6,La Liga,Estadio Manuel Martínez Valero,Carlos Clos Gómez
+267343,2014/2015,2015-02-28,Granada,Barcelona,1,3,La Liga,Estadio Nuevo Los Cármenes,
+266631,2014/2015,2015-05-17,Atlético Madrid,Barcelona,0,1,La Liga,Estadio Vicente Calderón,Alberto Undiano Mallenco
+266320,2014/2015,2014-12-07,Barcelona,Espanyol,5,1,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+266230,2014/2015,2015-01-18,RC Deportivo La Coruña,Barcelona,0,4,La Liga,Estadio Abanca-Riazor,
+266525,2014/2015,2015-04-18,Barcelona,Valencia,2,0,La Liga,Spotify Camp Nou,José Luis González González
+266560,2014/2015,2014-11-30,Valencia,Barcelona,0,1,La Liga,Estadio de Mestalla,David Fernández Borbalan
+266846,2014/2015,2014-12-20,Barcelona,Córdoba CF,5,0,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+266531,2014/2015,2015-04-25,Espanyol,Barcelona,0,2,La Liga,RCDE Stadium,Antonio Miguel Mateu Lahoz
+266921,2014/2015,2014-08-24,Barcelona,Elche,3,0,La Liga,Spotify Camp Nou,Fernando Teixeira
+267499,2014/2015,2014-11-08,Almería,Barcelona,1,2,La Liga,Power Horse Stadium – Estadio de los Juegos Mediterráneos,Alberto Undiano Mallenco
+266741,2014/2015,2015-02-15,Barcelona,Levante UD,5,0,La Liga,Spotify Camp Nou,
+266871,2014/2015,2015-02-08,Athletic Club,Barcelona,2,5,La Liga,San Mamés Barria,Antonio Miguel Mateu Lahoz
+266967,2014/2015,2015-03-14,Eibar,Barcelona,0,2,La Liga,Estadio Municipal de Ipurúa,
+266929,2014/2015,2015-04-05,Celta Vigo,Barcelona,0,1,La Liga,Abanca-Balaídos,
+266770,2014/2015,2014-09-21,Levante UD,Barcelona,0,5,La Liga,Estadio Ciudad de Valencia,José Luis González González
+266142,2014/2015,2015-04-11,Sevilla,Barcelona,2,2,La Liga,Estadio Ramón Sánchez Pizjuán,
+267368,2013/2014,2014-04-05,Barcelona,Real Betis,3,1,La Liga,Spotify Camp Nou,Eduardo Prieto Iglesias
+70301,2013/2014,2013-09-14,Barcelona,Sevilla,3,2,La Liga,Spotify Camp Nou,César Muñiz
+70298,2013/2014,2013-09-01,Valencia,Barcelona,2,3,La Liga,Estadio de Mestalla,José Teixeira
+70302,2013/2014,2013-09-21,Rayo Vallecano,Barcelona,0,4,La Liga,Estadio de Vallecas,Carlos Clos Gómez
+70291,2013/2014,2014-01-26,Barcelona,Málaga,3,0,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+267138,2013/2014,2014-04-12,Granada,Barcelona,1,0,La Liga,Estadio Nuevo Los Cármenes,Carlos Delgado
+267520,2013/2014,2013-09-24,Barcelona,Real Sociedad,4,1,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+70289,2013/2014,2014-04-27,Villarreal,Barcelona,2,3,La Liga,Estadio de la Cerámica,David Fernández Borbalan
+266066,2013/2014,2014-03-02,Barcelona,Almería,4,1,La Liga,Spotify Camp Nou,
+267675,2013/2014,2014-02-09,Sevilla,Barcelona,1,4,La Liga,Estadio Ramón Sánchez Pizjuán,José Teixeira
+70288,2013/2014,2014-01-19,Levante UD,Barcelona,1,1,La Liga,Estadio Ciudad de Valencia,
+266074,2013/2014,2014-03-16,Barcelona,Osasuna,7,0,La Liga,Spotify Camp Nou,José Teixeira
+267567,2013/2014,2014-04-20,Barcelona,Athletic Club,2,1,La Liga,Spotify Camp Nou,
+266201,2013/2014,2014-05-11,Elche,Barcelona,0,0,La Liga,Estadio Manuel Martínez Valero,Fernando Teixeira
+266274,2013/2014,2014-03-26,Barcelona,Celta Vigo,3,0,La Liga,Spotify Camp Nou,Miguel Ayza
+70293,2013/2014,2013-10-26,Barcelona,Real Madrid,2,1,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+265918,2013/2014,2014-02-15,Barcelona,Rayo Vallecano,6,0,La Liga,Spotify Camp Nou,
+70277,2013/2014,2013-08-18,Barcelona,Levante UD,7,0,La Liga,Spotify Camp Nou,
+70283,2013/2014,2013-11-01,Barcelona,Espanyol,1,0,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+70306,2013/2014,2014-03-29,Espanyol,Barcelona,0,1,La Liga,RCDE Stadium,Carlos Clos Gómez
+266256,2013/2014,2014-05-17,Barcelona,Atlético Madrid,1,1,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+266613,2013/2014,2014-02-01,Barcelona,Valencia,2,3,La Liga,Spotify Camp Nou,Pedro Jesús Pérez Montero
+266491,2013/2014,2014-05-03,Barcelona,Getafe,2,2,La Liga,Spotify Camp Nou,José Teixeira
+265830,2013/2014,2014-01-11,Atlético Madrid,Barcelona,0,0,La Liga,Estadio Vicente Calderón,Antonio Miguel Mateu Lahoz
+265857,2013/2014,2014-03-23,Real Madrid,Barcelona,3,4,La Liga,Estadio Santiago Bernabéu,Alberto Undiano Mallenco
+266883,2013/2014,2013-11-10,Real Betis,Barcelona,1,4,La Liga,Estadio Benito Villamarín,José Luis González González
+266603,2013/2014,2014-03-08,Real Valladolid,Barcelona,1,0,La Liga,Estadio Municipal José Zorrilla,
+265837,2013/2014,2014-02-22,Real Sociedad,Barcelona,3,1,La Liga,Reale Arena,David Fernández Borbalan
+266462,2013/2014,2013-10-19,Osasuna,Barcelona,0,0,La Liga,Estadio El Sadar,Pedro Jesús Pérez Montero
+267192,2013/2014,2013-10-29,Celta Vigo,Barcelona,0,3,La Liga,Abanca-Balaídos,David Fernández Borbalan
+266420,2013/2014,2013-09-28,Almería,Barcelona,0,2,La Liga,Power Horse Stadium – Estadio de los Juegos Mediterráneos,Miguel Ayza
+266015,2012/2013,2012-12-22,Real Valladolid,Barcelona,1,3,La Liga,Estadio Municipal José Zorrilla,Carlos Clos Gómez
+70270,2012/2013,2012-09-22,Barcelona,Granada,2,0,La Liga,Spotify Camp Nou,
+70281,2012/2013,2013-05-05,Barcelona,Real Betis,4,2,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+70308,2012/2013,2012-11-03,Barcelona,Celta Vigo,3,1,La Liga,Spotify Camp Nou,David Fernández Borbalan
+70282,2012/2013,2013-02-03,Valencia,Barcelona,1,1,La Liga,Estadio de Mestalla,José Luis González González
+266724,2012/2013,2012-11-11,Mallorca,Barcelona,2,4,La Liga,Estadi Mallorca Son Moix,Ignacio Iglesias Villanueva
+70272,2012/2013,2013-03-02,Real Madrid,Barcelona,2,1,La Liga,Estadio Santiago Bernabéu,Miguel Pérez
+70304,2012/2013,2012-10-20,RC Deportivo La Coruña,Barcelona,4,5,La Liga,Estadio Abanca-Riazor,José Paradas
+70280,2012/2013,2012-11-25,Levante UD,Barcelona,0,4,La Liga,Estadio Ciudad de Valencia,Pedro Jesús Pérez Montero
+70296,2012/2013,2012-12-16,Barcelona,Atlético Madrid,4,1,La Liga,Spotify Camp Nou,Miguel Pérez
+70297,2012/2013,2013-02-10,Barcelona,Getafe,6,1,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+266433,2012/2013,2013-01-06,Barcelona,Espanyol,4,0,La Liga,Spotify Camp Nou,Jesús Gil Manzano
+70256,2012/2013,2013-03-30,Celta Vigo,Barcelona,2,2,La Liga,Abanca-Balaídos,Antonio Miguel Mateu Lahoz
+70259,2012/2013,2012-08-19,Barcelona,Real Sociedad,5,1,La Liga,Spotify Camp Nou,José Luis González González
+70260,2012/2013,2013-01-27,Barcelona,Osasuna,5,1,La Liga,Spotify Camp Nou,Fernando Teixeira
+70263,2012/2013,2012-12-01,Barcelona,Athletic Club,5,1,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+70276,2012/2013,2012-10-27,Rayo Vallecano,Barcelona,0,5,La Liga,Estadio de Vallecas,Miguel Pérez
+70287,2012/2013,2013-01-19,Real Sociedad,Barcelona,3,2,La Liga,Reale Arena,Alberto Undiano Mallenco
+70284,2012/2013,2013-05-12,Atlético Madrid,Barcelona,1,2,La Liga,Estadio Vicente Calderón,Pedro Jesús Pérez Montero
+70275,2012/2013,2012-09-29,Sevilla,Barcelona,2,3,La Liga,Estadio Ramón Sánchez Pizjuán,Antonio Miguel Mateu Lahoz
+70286,2012/2013,2012-09-02,Barcelona,Valencia,1,0,La Liga,Spotify Camp Nou,Miguel Pérez
+70309,2012/2013,2012-11-17,Barcelona,Real Zaragoza,3,1,La Liga,Spotify Camp Nou,Miguel Ayza
+70300,2012/2013,2012-10-07,Barcelona,Real Madrid,2,2,La Liga,Spotify Camp Nou,Carlos Delgado
+70295,2012/2013,2012-12-09,Real Betis,Barcelona,1,2,La Liga,Estadio Benito Villamarín,Carlos Velasco Carballo
+70307,2012/2013,2013-03-17,Barcelona,Rayo Vallecano,3,1,La Liga,Spotify Camp Nou,José Luis González González
+70305,2012/2013,2013-03-09,Barcelona,RC Deportivo La Coruña,2,0,La Liga,Spotify Camp Nou,Pedro Jesús Pérez Montero
+266827,2012/2013,2013-01-13,Málaga,Barcelona,1,3,La Liga,Estadio La Rosaleda,Carlos Delgado
+267502,2012/2013,2013-04-27,Athletic Club,Barcelona,2,2,La Liga,Estadio San Mamés,Ignacio Iglesias Villanueva
+70271,2012/2013,2013-02-23,Barcelona,Sevilla,2,1,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+70294,2012/2013,2013-02-16,Granada,Barcelona,1,2,La Liga,Estadio Nuevo Los Cármenes,
+70262,2012/2013,2012-08-26,Osasuna,Barcelona,1,2,La Liga,Estadio El Sadar,César Muñiz
+70292,2012/2013,2012-09-15,Getafe,Barcelona,1,4,La Liga,Coliseum Alfonso Pérez,Fernando Teixeira
+69328,2011/2012,2012-02-19,Barcelona,Valencia,5,1,La Liga,Spotify Camp Nou,Turienzo
+69329,2011/2012,2011-10-22,Barcelona,Sevilla,0,0,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+70219,2011/2012,2012-04-07,Real Zaragoza,Barcelona,1,4,La Liga,Estadio de la Romareda,Turienzo
+69331,2011/2012,2011-11-19,Barcelona,Real Zaragoza,4,0,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+69337,2011/2012,2012-02-26,Atlético Madrid,Barcelona,1,2,La Liga,Estadio Vicente Calderón,Miguel Pérez
+69322,2011/2012,2012-03-11,Racing Santander,Barcelona,0,2,La Liga,Campos de Sport de El Sardinero,
+69316,2011/2012,2012-02-04,Barcelona,Real Sociedad,2,1,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+69332,2011/2012,2011-11-29,Barcelona,Rayo Vallecano,4,0,La Liga,Spotify Camp Nou,Miguel Pérez
+69335,2011/2012,2012-01-22,Málaga,Barcelona,1,4,La Liga,Estadio La Rosaleda,Alberto Undiano Mallenco
+69330,2011/2012,2011-11-06,Athletic Club,Barcelona,2,2,La Liga,Estadio San Mamés,José Paradas
+69297,2011/2012,2011-09-24,Barcelona,Atlético Madrid,5,0,La Liga,Spotify Camp Nou,Carlos Delgado
+69325,2011/2012,2012-03-24,Mallorca,Barcelona,0,2,La Liga,Estadi Mallorca Son Moix,Miguel Ayza
+69324,2011/2012,2012-04-21,Barcelona,Real Madrid,1,2,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+70225,2011/2012,2012-03-20,Barcelona,Granada,5,3,La Liga,Spotify Camp Nou,José Teixeira
+69293,2011/2012,2011-10-15,Barcelona,Racing Santander,3,0,La Liga,Spotify Camp Nou,Miguel Ayza
+70223,2011/2012,2011-09-21,Valencia,Barcelona,2,2,La Liga,Estadio de Mestalla,Carlos Velasco Carballo
+69333,2011/2012,2011-12-03,Barcelona,Levante UD,5,0,La Liga,Spotify Camp Nou,José Teixeira
+69264,2011/2012,2011-09-10,Real Sociedad,Barcelona,2,2,La Liga,Reale Arena,Antonio Miguel Mateu Lahoz
+69343,2011/2012,2012-04-10,Barcelona,Getafe,4,0,La Liga,Spotify Camp Nou,José Luis González González
+69340,2011/2012,2012-05-02,Barcelona,Málaga,4,1,La Liga,Spotify Camp Nou,Turienzo
+69265,2011/2012,2011-10-02,Sporting Gijón,Barcelona,0,1,La Liga,Estadio Municipal El Molinón,Carlos Clos Gómez
+69319,2011/2012,2012-05-12,Real Betis,Barcelona,2,2,La Liga,Estadio Benito Villamarín,Miguel Ayza
+69334,2011/2012,2011-12-10,Real Madrid,Barcelona,1,3,La Liga,Estadio Santiago Bernabéu,David Fernández Borbalan
+69327,2011/2012,2012-01-15,Barcelona,Real Betis,4,2,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+69315,2011/2012,2011-11-26,Getafe,Barcelona,1,0,La Liga,Coliseum Alfonso Pérez,Fernando Teixeira
+69336,2011/2012,2012-02-11,Osasuna,Barcelona,3,2,La Liga,Estadio El Sadar,José Paradas
+69326,2011/2012,2012-03-17,Sevilla,Barcelona,0,2,La Liga,Estadio Ramón Sánchez Pizjuán,José Luis González González
+69268,2011/2012,2011-08-29,Barcelona,Villarreal,5,0,La Liga,Spotify Camp Nou,Turienzo
+69320,2011/2012,2012-05-05,Barcelona,Espanyol,4,0,La Liga,Spotify Camp Nou,Fernando Teixeira
+69312,2011/2012,2012-01-08,Espanyol,Barcelona,1,1,La Liga,RCDE Stadium,Turienzo
+69314,2011/2012,2011-10-29,Barcelona,Mallorca,5,0,La Liga,Spotify Camp Nou,Pedro Jesús Pérez Montero
+69318,2011/2012,2011-10-25,Granada,Barcelona,0,1,La Liga,Estadio Nuevo Los Cármenes,César Muñiz
+69338,2011/2012,2012-01-28,Villarreal,Barcelona,0,0,La Liga,Estadio de la Cerámica,José Teixeira
+70220,2011/2012,2011-09-17,Barcelona,Osasuna,8,0,La Liga,Spotify Camp Nou,César Muñiz
+70224,2011/2012,2012-04-29,Rayo Vallecano,Barcelona,0,7,La Liga,Estadio de Vallecas,Carlos Delgado
+70221,2011/2012,2012-04-14,Levante UD,Barcelona,1,2,La Liga,Estadio Ciudad de Valencia,José Teixeira
+69323,2011/2012,2012-03-31,Barcelona,Athletic Club,2,0,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+69276,2010/2011,2011-02-05,Barcelona,Atlético Madrid,3,0,La Liga,Spotify Camp Nou,Turienzo
+69304,2010/2011,2011-04-02,Villarreal,Barcelona,0,1,La Liga,Estadio de la Cerámica,Rafael Ramírez Domínguez
+69307,2010/2011,2010-12-04,Osasuna,Barcelona,0,3,La Liga,Estadio El Sadar,Fernando Teixeira
+69271,2010/2011,2011-04-23,Barcelona,Osasuna,2,0,La Liga,Spotify Camp Nou,Carlos Delgado
+69305,2010/2011,2011-04-09,Barcelona,Almería,3,1,La Liga,Spotify Camp Nou,Miguel Ayza
+69278,2010/2011,2011-01-16,Barcelona,Málaga,4,1,La Liga,Spotify Camp Nou,José Luis González González
+69275,2010/2011,2010-12-18,Espanyol,Barcelona,1,5,La Liga,RCDE Stadium,Alberto Undiano Mallenco
+69295,2010/2011,2011-01-22,Barcelona,Racing Santander,3,0,La Liga,Spotify Camp Nou,Ignacio Iglesias Villanueva
+69270,2010/2011,2010-11-07,Getafe,Barcelona,1,3,La Liga,Coliseum Alfonso Pérez,Miguel Ayza
+69303,2010/2011,2011-03-19,Barcelona,Getafe,2,1,La Liga,Spotify Camp Nou,César Muñiz
+69245,2010/2011,2011-04-16,Real Madrid,Barcelona,1,1,La Liga,Estadio Santiago Bernabéu,César Muñiz
+69287,2010/2011,2010-09-11,Barcelona,Hércules,0,2,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+69296,2010/2011,2011-01-29,Hércules,Barcelona,0,3,La Liga,Estadio José Rico Pérez,David Fernández Borbalan
+69260,2010/2011,2010-10-16,Barcelona,Valencia,2,1,La Liga,Spotify Camp Nou,Fernando Teixeira
+69269,2010/2011,2010-09-19,Atlético Madrid,Barcelona,1,2,La Liga,Estadio Vicente Calderón,David Fernández Borbalan
+69246,2010/2011,2011-04-30,Real Sociedad,Barcelona,2,1,La Liga,Reale Arena,Fernando Teixeira
+69302,2010/2011,2010-12-12,Barcelona,Real Sociedad,5,0,La Liga,Spotify Camp Nou,David Fernández Borbalan
+69282,2010/2011,2011-02-20,Barcelona,Athletic Club,2,1,La Liga,Spotify Camp Nou,Rafael Ramírez Domínguez
+69274,2010/2011,2011-03-02,Valencia,Barcelona,0,1,La Liga,Estadio de Mestalla,Eduardo Iturralde Gonzalez
+69283,2010/2011,2011-02-26,Mallorca,Barcelona,0,3,La Liga,Estadi Mallorca Son Moix,Carlos Velasco Carballo
+69280,2010/2011,2011-01-08,RC Deportivo La Coruña,Barcelona,0,4,La Liga,Estadio Abanca-Riazor,Carlos Delgado
+69286,2010/2011,2010-08-29,Racing Santander,Barcelona,0,3,La Liga,Campos de Sport de El Sardinero,Carlos Delgado
+69291,2010/2011,2011-03-13,Sevilla,Barcelona,1,1,La Liga,Estadio Ramón Sánchez Pizjuán,Miguel Pérez
+69236,2010/2011,2010-10-03,Barcelona,Mallorca,1,1,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+69234,2010/2011,2011-05-08,Barcelona,Espanyol,2,0,La Liga,Spotify Camp Nou,David Fernández Borbalan
+69272,2010/2011,2011-05-11,Levante UD,Barcelona,1,1,La Liga,Estadio Ciudad de Valencia,José Paradas
+69308,2010/2011,2010-11-13,Barcelona,Villarreal,3,1,La Liga,Spotify Camp Nou,Carlos Delgado
+69299,2010/2011,2010-11-29,Barcelona,Real Madrid,5,0,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+69300,2010/2011,2011-03-05,Barcelona,Real Zaragoza,1,0,La Liga,Spotify Camp Nou,Fernando Teixeira
+69289,2010/2011,2010-10-30,Barcelona,Sevilla,5,0,La Liga,Spotify Camp Nou,Turienzo
+69263,2010/2011,2010-10-23,Real Zaragoza,Barcelona,0,2,La Liga,Estadio de la Romareda,Miguel Pérez
+69306,2010/2011,2010-11-20,Almería,Barcelona,0,8,La Liga,Power Horse Stadium – Estadio de los Juegos Mediterráneos,César Muñiz
+69248,2010/2011,2011-02-12,Sporting Gijón,Barcelona,1,1,La Liga,Estadio Municipal El Molinón,Miguel Pérez
+69243,2009/2010,2010-01-16,Barcelona,Sevilla,4,0,La Liga,Spotify Camp Nou,Carlos Delgado
+69241,2009/2010,2010-05-04,Barcelona,Tenerife,4,1,La Liga,Spotify Camp Nou,Carlos Delgado
+69239,2009/2010,2010-05-08,Sevilla,Barcelona,2,3,La Liga,Estadio Ramón Sánchez Pizjuán,Alberto Undiano Mallenco
+69257,2009/2010,2010-03-24,Barcelona,Osasuna,2,0,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+69253,2009/2010,2009-10-25,Barcelona,Real Zaragoza,6,1,La Liga,Spotify Camp Nou,José Paradas
+69244,2009/2010,2010-05-01,Villarreal,Barcelona,1,4,La Liga,Estadio de la Cerámica,Fernando Teixeira
+69277,2009/2010,2009-10-31,Osasuna,Barcelona,1,1,La Liga,Estadio El Sadar,Antonio Rubinos Perez
+69229,2009/2010,2009-09-12,Getafe,Barcelona,0,2,La Liga,Coliseum Alfonso Pérez,Eduardo Iturralde Gonzalez
+69219,2009/2010,2010-01-10,Tenerife,Barcelona,0,5,La Liga,Estadio Heliodoro Rodríguez Lopéz,Miguel Pérez
+69218,2009/2010,2009-12-05,RC Deportivo La Coruña,Barcelona,1,3,La Liga,Estadio Abanca-Riazor,David Fernández Borbalan
+69250,2009/2010,2009-11-07,Barcelona,Mallorca,4,2,La Liga,Spotify Camp Nou,Turienzo
+69242,2009/2010,2010-05-16,Barcelona,Real Valladolid,4,0,La Liga,Spotify Camp Nou,Miguel Pérez
+69256,2009/2010,2009-10-03,Barcelona,Almería,1,0,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+69298,2009/2010,2010-03-27,Mallorca,Barcelona,0,1,La Liga,Estadi Mallorca Son Moix,David Fernández Borbalan
+69259,2009/2010,2010-04-10,Real Madrid,Barcelona,0,2,La Liga,Estadio Santiago Bernabéu,Manuel Enrique Mejuto Gonzalez
+69224,2009/2010,2010-03-14,Barcelona,Valencia,3,0,La Liga,Spotify Camp Nou,César Muñiz
+69210,2009/2010,2010-01-23,Real Valladolid,Barcelona,0,3,La Liga,Estadio Municipal José Zorrilla,Rafael Ramírez Domínguez
+69220,2009/2010,2010-01-30,Sporting Gijón,Barcelona,0,1,La Liga,Estadio Municipal El Molinón,José Paradas
+69237,2009/2010,2010-02-14,Atlético Madrid,Barcelona,2,1,La Liga,Estadio Vicente Calderón,Eduardo Iturralde Gonzalez
+69226,2009/2010,2010-03-06,Almería,Barcelona,2,2,La Liga,Power Horse Stadium – Estadio de los Juegos Mediterráneos,Carlos Clos Gómez
+69252,2009/2010,2009-10-17,Valencia,Barcelona,0,0,La Liga,Estadio de Mestalla,Alfonso Perez Burrull
+69255,2009/2010,2009-09-26,Málaga,Barcelona,0,2,La Liga,Estadio La Rosaleda,Carlos Delgado
+69214,2009/2010,2010-04-24,Barcelona,Xerez,3,1,La Liga,Spotify Camp Nou,César Muñiz
+69262,2009/2010,2009-11-29,Barcelona,Real Madrid,1,0,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+69240,2009/2010,2010-02-06,Barcelona,Getafe,2,1,La Liga,Spotify Camp Nou,Fernando Teixeira
+69233,2009/2010,2010-02-20,Barcelona,Racing Santander,4,0,La Liga,Spotify Camp Nou,David Fernández Borbalan
+69213,2009/2010,2010-04-17,Espanyol,Barcelona,0,0,La Liga,RCDE Stadium,Alberto Undiano Mallenco
+69238,2009/2010,2010-02-27,Barcelona,Málaga,2,1,La Liga,Spotify Camp Nou,Antonio Rubinos Perez
+69267,2009/2010,2009-12-02,Xerez,Barcelona,0,2,La Liga,Estadio Municipal de Chapín,Carlos Velasco Carballo
+69288,2009/2010,2009-11-21,Athletic Club,Barcelona,1,1,La Liga,Estadio San Mamés,Fernando Teixeira
+69254,2009/2010,2009-09-22,Racing Santander,Barcelona,1,4,La Liga,Campos de Sport de El Sardinero,Antonio Miguel Mateu Lahoz
+69292,2009/2010,2009-09-19,Barcelona,Atlético Madrid,5,2,La Liga,Spotify Camp Nou,Manuel Enrique Mejuto Gonzalez
+69227,2009/2010,2010-03-21,Real Zaragoza,Barcelona,2,4,La Liga,Estadio de la Romareda,Carlos Delgado
+69247,2009/2010,2010-04-03,Barcelona,Athletic Club,4,1,La Liga,Spotify Camp Nou,Antonio Miguel Mateu Lahoz
+69221,2009/2010,2010-04-14,Barcelona,RC Deportivo La Coruña,3,0,La Liga,Spotify Camp Nou,José Paradas
+69225,2008/2009,2008-12-13,Barcelona,Real Madrid,2,0,La Liga,Spotify Camp Nou,Luis Medina Cantalejo
+69212,2008/2009,2008-10-04,Barcelona,Atlético Madrid,6,1,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+69235,2008/2009,2008-11-01,Málaga,Barcelona,1,4,La Liga,Estadio La Rosaleda,Carlos Velasco Carballo
+69232,2008/2009,2008-10-25,Barcelona,Almería,5,0,La Liga,Spotify Camp Nou,Alfonso Perez Burrull
+69216,2008/2009,2009-03-07,Barcelona,Athletic Club,2,0,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+69209,2008/2009,2009-02-01,Racing Santander,Barcelona,1,2,La Liga,Campos de Sport de El Sardinero,David Fernández Borbalan
+69231,2008/2009,2009-02-08,Barcelona,Sporting Gijón,3,1,La Liga,Spotify Camp Nou,Antonio Rubinos Perez
+69217,2008/2009,2009-05-10,Barcelona,Villarreal,3,3,La Liga,Spotify Camp Nou,Fernando Teixeira
+69273,2008/2009,2009-04-04,Real Valladolid,Barcelona,0,1,La Liga,Estadio Municipal José Zorrilla,Miguel Pérez
+69222,2008/2009,2009-04-11,Barcelona,Recreativo Huelva,2,0,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+69223,2008/2009,2009-04-18,Getafe,Barcelona,0,1,La Liga,Coliseum Alfonso Pérez,Turienzo
+69195,2008/2009,2009-02-14,Real Betis,Barcelona,2,2,La Liga,Estadio Benito Villamarín,Eduardo Iturralde Gonzalez
+69251,2008/2009,2009-04-25,Valencia,Barcelona,2,2,La Liga,Estadio de Mestalla,César Muñiz
+69185,2008/2009,2009-03-01,Atlético Madrid,Barcelona,4,3,La Liga,Estadio Vicente Calderón,Bernardino Gonzalez
+69142,2008/2009,2009-03-22,Barcelona,Málaga,6,0,La Liga,Spotify Camp Nou,César Muñiz
+69139,2008/2009,2009-02-21,Barcelona,Espanyol,1,2,La Liga,Spotify Camp Nou,Carlos Delgado
+69189,2008/2009,2009-01-24,Barcelona,CD Numancia de Soria,4,1,La Liga,Spotify Camp Nou,Miguel Pérez
+69171,2008/2009,2008-11-29,Sevilla,Barcelona,0,3,La Liga,Estadio Ramón Sánchez Pizjuán,Alberto Undiano Mallenco
+69249,2008/2009,2009-05-02,Real Madrid,Barcelona,2,6,La Liga,Estadio Santiago Bernabéu,Alberto Undiano Mallenco
+69215,2008/2009,2008-09-13,Barcelona,Racing Santander,1,1,La Liga,Spotify Camp Nou,Rafael Ramírez Domínguez
+69138,2008/2009,2008-09-21,Sporting Gijón,Barcelona,1,6,La Liga,Estadio Municipal El Molinón,Carlos Megía Dávila
+69147,2008/2009,2008-08-31,CD Numancia de Soria,Barcelona,1,0,La Liga,Los Pajaritos,David Fernández Borbalan
+69177,2008/2009,2009-03-15,Almería,Barcelona,0,2,La Liga,Power Horse Stadium – Estadio de los Juegos Mediterráneos,Manuel Enrique Mejuto Gonzalez
+69207,2008/2009,2008-09-24,Barcelona,Real Betis,3,2,La Liga,Spotify Camp Nou,Arturo Daudén Ibáñez
+69228,2008/2009,2008-12-21,Villarreal,Barcelona,1,2,La Liga,Estadio de la Cerámica,Carlos Clos Gómez
+69183,2008/2009,2009-01-17,Barcelona,RC Deportivo La Coruña,5,0,La Liga,Spotify Camp Nou,Julian Rodriguez Santiago
+69279,2008/2009,2008-11-08,Barcelona,Real Valladolid,6,0,La Liga,Spotify Camp Nou,Fernando Teixeira
+69285,2008/2009,2008-11-16,Recreativo Huelva,Barcelona,0,2,La Liga,Estadio Nuevo Colombino,Miguel Pérez
+69211,2008/2009,2008-09-27,Espanyol,Barcelona,1,2,La Liga,Estadi Olímpic Lluís Companys,Luis Medina Cantalejo
+69230,2008/2009,2009-01-11,Osasuna,Barcelona,2,3,La Liga,Estadio El Sadar,Fernando Teixeira
+69149,2008/2009,2008-12-06,Barcelona,Valencia,4,0,La Liga,Spotify Camp Nou,David Fernández Borbalan
+69151,2007/2008,2007-09-29,Levante UD,Barcelona,1,4,La Liga,Estadio Ciudad de Valencia,Carlos Clos Gómez
+69144,2007/2008,2007-10-07,Barcelona,Atlético Madrid,3,0,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+69169,2007/2008,2007-09-02,Barcelona,Athletic Club,3,1,La Liga,Spotify Camp Nou,Carlos Megía Dávila
+68360,2007/2008,2008-02-24,Barcelona,Levante UD,5,1,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+69186,2007/2008,2008-05-17,Real Murcia CF,Barcelona,3,5,La Liga,	Estadio Enrique Roca de Murcia,Rafael Ramírez Domínguez
+69180,2007/2008,2007-08-26,Racing Santander,Barcelona,0,0,La Liga,Campos de Sport de El Sardinero,César Muñiz
+69143,2007/2008,2007-09-26,Barcelona,Real Zaragoza,4,1,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+69181,2007/2008,2008-01-27,Athletic Club,Barcelona,1,1,La Liga,Estadio San Mamés,Alberto Undiano Mallenco
+68365,2007/2008,2008-03-01,Atlético Madrid,Barcelona,4,2,La Liga,Estadio Vicente Calderón,David Fernández Borbalan
+69178,2007/2008,2007-11-10,Getafe,Barcelona,2,0,La Liga,Coliseum Alfonso Pérez,Arturo Daudén Ibáñez
+68364,2007/2008,2007-10-20,Villarreal,Barcelona,3,1,La Liga,Estadio de la Cerámica,Manuel Enrique Mejuto Gonzalez
+69170,2007/2008,2007-12-09,Barcelona,RC Deportivo La Coruña,2,1,La Liga,Spotify Camp Nou,David Fernández Borbalan
+68359,2007/2008,2008-04-19,Barcelona,Espanyol,0,0,La Liga,Spotify Camp Nou,Miguel Pérez
+68356,2007/2008,2007-12-01,Espanyol,Barcelona,1,1,La Liga,Estadi Olímpic Lluís Companys,Alfonso Perez Burrull
+69158,2007/2008,2007-10-28,Barcelona,Almería,2,0,La Liga,Spotify Camp Nou,Miguel Ayza
+69187,2007/2008,2008-02-03,Barcelona,Osasuna,1,0,La Liga,Spotify Camp Nou,Turienzo
+68363,2007/2008,2007-11-01,Real Valladolid,Barcelona,1,1,La Liga,Estadio Municipal José Zorrilla,Carlos Velasco Carballo
+69166,2007/2008,2007-11-04,Barcelona,Real Betis,3,0,La Liga,Spotify Camp Nou,Fernando Teixeira
+68366,2007/2008,2008-05-11,Barcelona,Mallorca,2,3,La Liga,Spotify Camp Nou,Antonio Rubinos Perez
+69148,2007/2008,2007-09-22,Barcelona,Sevilla,2,1,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+69184,2007/2008,2007-11-24,Barcelona,Recreativo Huelva,3,0,La Liga,Spotify Camp Nou,Antonio Rubinos Perez
+69173,2007/2008,2008-01-20,Barcelona,Racing Santander,1,0,La Liga,Spotify Camp Nou,Luis Medina Cantalejo
+69146,2007/2008,2008-02-09,Sevilla,Barcelona,1,1,La Liga,Estadio Ramón Sánchez Pizjuán,Fernando Teixeira
+69182,2007/2008,2008-02-16,Real Zaragoza,Barcelona,1,2,La Liga,Estadio de la Romareda,Bernardino Gonzalez
+68358,2007/2008,2008-04-12,Recreativo Huelva,Barcelona,2,2,La Liga,Estadio Nuevo Colombino,Carlos Clos Gómez
+68361,2007/2008,2008-05-07,Real Madrid,Barcelona,4,1,La Liga,Estadio Santiago Bernabéu,Alfonso Perez Burrull
+69141,2007/2008,2008-05-04,Barcelona,Valencia,6,0,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+69145,2007/2008,2007-12-15,Valencia,Barcelona,0,3,La Liga,Estadio de Mestalla,Eduardo Iturralde Gonzalez
+69176,2006/2007,2007-05-20,Atlético Madrid,Barcelona,0,6,La Liga,Estadio Vicente Calderón,César Muñiz
+69179,2006/2007,2007-04-07,Real Zaragoza,Barcelona,1,0,La Liga,Estadio de la Romareda,Luis Medina Cantalejo
+68334,2006/2007,2007-03-03,Sevilla,Barcelona,2,1,La Liga,Estadio Ramón Sánchez Pizjuán,Bernardino Gonzalez
+68333,2006/2007,2007-02-25,Barcelona,Athletic Club,3,0,La Liga,Spotify Camp Nou,Vicente José Lizondo Cortés
+68336,2006/2007,2007-06-17,Gimnàstic Tarragona,Barcelona,1,5,La Liga,Nou Estadi Costa Daurada,Alberto Undiano Mallenco
+68326,2006/2007,2006-08-28,Celta Vigo,Barcelona,2,3,La Liga,Abanca-Balaídos,Miguel Pérez
+69162,2006/2007,2007-05-13,Barcelona,Real Betis,1,1,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+68335,2006/2007,2007-03-10,Barcelona,Real Madrid,3,3,La Liga,Spotify Camp Nou,Alberto Undiano Mallenco
+68332,2006/2007,2007-02-18,Valencia,Barcelona,2,1,La Liga,Estadio de Mestalla,Eduardo Iturralde Gonzalez
+68330,2006/2007,2006-10-22,Real Madrid,Barcelona,2,0,La Liga,Estadio Santiago Bernabéu,Alfonso Perez Burrull
+68329,2006/2007,2006-10-15,Barcelona,Sevilla,3,1,La Liga,Spotify Camp Nou,César Muñiz
+68341,2006/2007,2007-03-17,Recreativo Huelva,Barcelona,0,4,La Liga,Estadio Nuevo Colombino,Turienzo
+69165,2006/2007,2007-06-09,Barcelona,Espanyol,2,2,La Liga,Spotify Camp Nou,Julian Rodriguez Santiago
+69155,2006/2007,2007-04-22,Villarreal,Barcelona,2,0,La Liga,Estadio de la Cerámica,Alfonso Perez Burrull
+69154,2006/2007,2007-02-11,Barcelona,Racing Santander,2,0,La Liga,Spotify Camp Nou,Manuel Enrique Mejuto Gonzalez
+69156,2006/2007,2007-04-29,Barcelona,Levante UD,1,0,La Liga,Spotify Camp Nou,Carlos Clos Gómez
+69159,2006/2007,2007-04-15,Barcelona,Mallorca,1,0,La Liga,Spotify Camp Nou,Rafael Ramírez Domínguez
+69175,2006/2007,2007-03-31,Barcelona,RC Deportivo La Coruña,2,1,La Liga,Spotify Camp Nou,Miguel Ayza
+69160,2006/2007,2007-05-05,Real Sociedad,Barcelona,0,2,La Liga,Reale Arena,Fernando Teixeira
+68331,2006/2007,2006-11-12,Barcelona,Real Zaragoza,3,1,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+68328,2006/2007,2006-09-24,Barcelona,Valencia,1,1,La Liga,Spotify Camp Nou,Arturo Daudén Ibáñez
+68340,2006/2007,2006-09-17,Racing Santander,Barcelona,0,3,La Liga,Campos de Sport de El Sardinero,Carlos Velasco Carballo
+69174,2006/2007,2006-11-04,RC Deportivo La Coruña,Barcelona,1,1,La Liga,Estadio Abanca-Riazor,Luis Medina Cantalejo
+68347,2006/2007,2006-09-30,Athletic Club,Barcelona,1,3,La Liga,Estadio San Mamés,David Fernández Borbalan
+68327,2006/2007,2006-09-09,Barcelona,Osasuna,3,0,La Liga,Spotify Camp Nou,Julian Rodriguez Santiago
+69157,2006/2007,2007-05-26,Barcelona,Getafe,1,0,La Liga,Spotify Camp Nou,Alfonso Perez Burrull
+69164,2005/2006,2005-10-26,Barcelona,Málaga,2,0,La Liga,Spotify Camp Nou,Puentes Leira
+68324,2005/2006,2006-01-22,Barcelona,Deportivo Alavés,2,0,La Liga,Spotify Camp Nou,Turienzo
+68320,2005/2006,2005-12-04,Villarreal,Barcelona,0,2,La Liga,Estadio de la Cerámica,César Muñiz
+68323,2005/2006,2005-12-20,Barcelona,Celta Vigo,2,0,La Liga,Spotify Camp Nou,Miguel Pérez
+69172,2005/2006,2006-02-18,Barcelona,Real Betis,5,1,La Liga,Spotify Camp Nou,Eduardo Iturralde Gonzalez
+68339,2005/2006,2005-11-06,Getafe,Barcelona,1,3,La Liga,Coliseum Alfonso Pérez,Arturo Daudén Ibáñez
+68348,2005/2006,2006-01-07,Espanyol,Barcelona,1,2,La Liga,Estadi Olímpic Lluís Companys,Bernardino Gonzalez
+68354,2005/2006,2005-11-27,Barcelona,Racing Santander,4,1,La Liga,Spotify Camp Nou,Rafael Ramírez Domínguez
+68351,2005/2006,2006-02-25,Real Zaragoza,Barcelona,0,2,La Liga,Estadio de la Romareda,Victor José Esquinas Torres
+68317,2005/2006,2005-10-01,Barcelona,Real Zaragoza,2,2,La Liga,Spotify Camp Nou,Carlos Megía Dávila
+68350,2005/2006,2006-02-05,Barcelona,Atlético Madrid,1,3,La Liga,Spotify Camp Nou,Vicente José Lizondo Cortés
+68325,2005/2006,2006-01-29,Mallorca,Barcelona,0,3,La Liga,Estadi Mallorca Son Moix,Carlos Megía Dávila
+68321,2005/2006,2005-12-11,Barcelona,Sevilla,2,1,La Liga,Spotify Camp Nou,Julian Rodriguez Santiago
+68319,2005/2006,2005-11-19,Real Madrid,Barcelona,0,3,La Liga,Estadio Santiago Bernabéu,Eduardo Iturralde Gonzalez
+68342,2005/2006,2006-01-15,Barcelona,Athletic Club,2,1,La Liga,Spotify Camp Nou,Fernando Teixeira
+68322,2005/2006,2005-12-17,Cádiz,Barcelona,1,3,La Liga,Estadio Nuevo Mirandilla,Miguel Ayza
+68318,2005/2006,2005-10-22,Barcelona,Osasuna,3,0,La Liga,Spotify Camp Nou,César Muñiz
+68314,2004/2005,2004-12-04,Barcelona,Málaga,4,0,La Liga,Spotify Camp Nou,José Omar Losantos
+68313,2004/2005,2004-10-24,Barcelona,Osasuna,3,0,La Liga,Spotify Camp Nou,Vicente José Lizondo Cortés
+68316,2004/2005,2005-05-01,Barcelona,Albacete,2,0,La Liga,Spotify Camp Nou,Carlos Velasco Carballo
+68315,2004/2005,2004-12-21,Barcelona,Levante UD,2,1,La Liga,Spotify Camp Nou,David Fernández Borbalan
+69153,2004/2005,2004-12-11,Albacete,Barcelona,1,2,La Liga,Estadio Carlos Belmonte,Alfonso Perez Burrull
+68352,2004/2005,2005-04-17,Barcelona,Getafe,2,0,La Liga,Spotify Camp Nou,Puentes Leira
+68353,2004/2005,2004-10-16,Espanyol,Barcelona,0,1,La Liga,Estadi Olímpic Lluís Companys,Carlos Megía Dávila
+3888713,1973/1974,1974-02-17,Real Madrid,Barcelona,0,5,La Liga,Estadio Santiago Bernabéu,
