@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-humo text-tinta font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display italic;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-black/10 bg-white shadow-sm;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  .btn-primary {
+    @apply btn bg-vino text-white hover:bg-vino-dark;
+  }
+  .btn-ghost {
+    @apply btn border border-black/15 bg-white text-tinta hover:bg-black/5;
+  }
+  .btn-gold {
+    @apply btn bg-dorado text-tinta hover:bg-dorado-light;
+  }
+  .input {
+    @apply w-full rounded-lg border border-black/15 bg-white px-3 py-2 text-sm outline-none focus:border-vino focus:ring-1 focus:ring-vino;
+  }
+  .label {
+    @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-black/50;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold;
+  }
+  .section-title {
+    @apply font-display text-2xl italic text-vino;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
